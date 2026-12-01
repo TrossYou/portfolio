@@ -6,7 +6,7 @@
 
 2026.10–11 · 6주 · 6인 · SSAFY 기업 연계 · 관리자 화면(기능 단위 풀스택) · 개발 서버
 
-<a href="https://glocare-admin-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Demo-4C6CB3?style=for-the-badge"><img src="https://img.shields.io/badge/Demo-2E4A8B?style=for-the-badge" alt="Demo"></picture></a> <a href="https://youtu.be/2vQnbvxbQD4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Video-4C6CB3?style=for-the-badge&logo=youtube&logoColor=white"><img src="https://img.shields.io/badge/Video-2E4A8B?style=for-the-badge&logo=youtube&logoColor=white" alt="Video"></picture></a>
+<a href="https://glocare.co.kr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Live-4C6CB3?style=for-the-badge"><img src="https://img.shields.io/badge/Live-2E4A8B?style=for-the-badge" alt="Live"></picture></a> <a href="https://glocare-admin-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Demo-4C6CB3?style=for-the-badge"><img src="https://img.shields.io/badge/Demo-2E4A8B?style=for-the-badge" alt="Demo"></picture></a> <a href="https://youtu.be/2vQnbvxbQD4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Video-4C6CB3?style=for-the-badge&logo=youtube&logoColor=white"><img src="https://img.shields.io/badge/Video-2E4A8B?style=for-the-badge&logo=youtube&logoColor=white" alt="Video"></picture></a>
 
 </div>
 
@@ -25,8 +25,7 @@
   - 팀 저장소에서 내가 처음 만든 관리자 화면 서버 쪽 파일(서버 액션 · 조회) 198개(2026.11.26 확인)
   - 코드 대부분은 AI 코딩 에이전트가 쓰고, 무엇을 만들지 · 어떤 안을 고를지 · main에 넣을지를 정하고 미리보기와 측정으로 확인함
 - 주소
-  - 서비스: 런칭 예정 · 주소 미정
-  - 리뉴얼 시연: [k15a401.p.ssafy.io](https://k15a401.p.ssafy.io/) — 팀이 만든 교육생 웹(팀 개발 서버)
+  - 서비스: [glocare.co.kr](https://glocare.co.kr) — 운영 중인 교육생 웹(2026.12.01 확인)
   - 관리자 화면 데모: [glocare-admin-demo.vercel.app](https://glocare-admin-demo.vercel.app/) — 계정 `demo@demo.com` / `demo1234`
     - 실제 관리자 화면은 회사 내부 화면이라 공개 주소가 없어, 같은 코드를 가짜 데이터를 넣은 개인 Supabase · Vercel에 띄움. 데이터는 매일 오전 4시에 처음 상태로 돌아감
     - 아래 화면은 이 데모에서 찍음

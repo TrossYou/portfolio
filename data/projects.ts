@@ -78,13 +78,13 @@ export const projects: Project[] = [
     name: '글로케어',
     tagline: '외국인 요양보호사의 교육부터 취업까지 한 곳에서 돕는 서비스',
     summary:
-      '교육생이 학습하는 웹과 직원이 교육생을 챙기는 관리자 화면을 6명이 6주 동안 만들었고, 회사가 런칭을 준비하고 있습니다. 저는 아래 네 가지를 맡았습니다.',
+      '교육생이 학습하는 웹과 직원이 교육생을 챙기는 관리자 화면을 6명이 6주 동안 만들었고, 지금 운영 중입니다. 저는 아래 네 가지를 맡았습니다.',
     period: '2026.10–11',
     duration: '6주',
     team: '6인',
     context: 'SSAFY 기업 연계',
     role: '관리자 화면(기능 단위 풀스택) · 개발 서버',
-    tags: [{ label: '런칭 준비 중', accent: true }, { label: 'SSAFY 기업 연계' }],
+    tags: [{ label: '운영 중', accent: true }, { label: 'SSAFY 기업 연계' }],
     featured: true,
     aiMode: 'AI 팀 운영',
     // 근거: 디자인은 볼트 사건 102~110(Claude Design 시안 · 클릭형 프로토타입), 화면 63개는 아래 Metric(팀 전체),
@@ -124,10 +124,12 @@ export const projects: Project[] = [
       },
     ],
     links: {
+      live: 'https://glocare.co.kr',
       demo: 'https://glocare-admin-demo.vercel.app/',
       video: 'https://youtu.be/2vQnbvxbQD4',
     },
     linkNotes: {
+      live: '운영 중인 교육생 웹',
       demo: '관리자 화면 데모 · 가짜 데이터 · demo@demo.com / demo1234',
       video: '관리자 화면 시연 영상 · 약 1분',
     },

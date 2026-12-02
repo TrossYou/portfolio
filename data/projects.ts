@@ -142,14 +142,6 @@ export const projects: Project[] = [
     ],
     metrics: [
       {
-        key: 'glocare-stage',
-        value: '0',
-        from: '14',
-        unit: '칸',
-        label: '직원이 직접 켜던 진행 단계 칸. 결제 · 배정 기록이 쌓이면 단계가 스스로 바뀜',
-        source: '옛 관리자 화면과 새 관리자 화면 코드의 직원 입력 칸 수, 2026.11',
-      },
-      {
         key: 'glocare-dashboard',
         value: '659',
         from: '1,300',
@@ -166,26 +158,10 @@ export const projects: Project[] = [
         source: '같은 PC · 같은 개발 DB · 운영 빌드, Lighthouse 5회 중앙값. 11.13판과 11.20판 비교, 로딩 개선 여러 건을 합친 효과, 2026.11.20',
       },
       {
-        key: 'glocare-resume',
-        value: '2.33',
-        from: '4.41',
-        unit: '초',
-        label: '이력서 창이 그려지는 시간. 화면 밀림(CLS) 0.55 → 0',
-        source: '같은 PC · 같은 개발 DB, 지금 코드에서 속도 개선 두 건만 되돌린 판과 비교, 전 5회 · 후 4회 중앙값, 2026.11.20',
-      },
-      {
-        value: '2',
-        from: '74',
-        unit: '클릭',
-        label: '학습이 멈춘 교육생 찾기',
-        source: '개발 서버 관리자 화면 · 같은 계정, 전후 각 1회, 2026.11',
-      },
-      {
-        value: '1',
-        from: '4',
-        unit: '클릭',
-        label: '교육생 상세에서 문자 보내기',
-        source: '개발 서버 관리자 화면 · 같은 교육생, 3회 중앙값, 2026.11',
+        value: '13',
+        unit: '개',
+        label: '문자 문구에서 교육생마다 DB 값으로 자동으로 채우는 자리({이름} · {교육원명} · {개강일} 등)',
+        source: '문자 템플릿의 자동 값 목록. 그 밖의 { } 자리는 보낼 때 직원이 입력. 「{」를 치면 값 목록이 뜨게 요구했고 구현은 AI 에이전트',
       },
       {
         value: '3',
@@ -195,11 +171,10 @@ export const projects: Project[] = [
         source: '관리자 화면 63개를 375px로 열어 셈, 2026.11',
       },
       {
-        value: '122',
-        from: '181',
-        unit: '초',
-        label: 'CI 파이프라인 전체 시간. 검사 러너 동시 실행 수를 늘린 뒤',
-        source: 'GitLab 파이프라인 두 번의 기록 비교, 2026.10',
+        value: '34',
+        unit: '건',
+        label: 'MR 검사가 main 머지 전에 막은 실패. 그중 빌드 깨짐 · 권한 확인 누락 · 접근성 등 코드 문제 6건',
+        source: 'GitLab, 2026.10.24–11.22 머지된 MR 1,035개 중 31개. 팀 규칙 위반 11건 · 테스트 자체 문제 17건',
       },
     ],
     scale: [

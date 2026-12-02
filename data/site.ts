@@ -57,8 +57,7 @@ export const historyKinds: TimelineKind[] = ['교육', '자격', '수상', '활�
 export type Found = { project: string; problem: string; from?: string; to: string; unit?: string; href: string };
 
 export const found: Found[] = [
-  { project: '글로케어', problem: '직원이 교육생 진행 단계를 하나하나 켜고 있었어요', from: '14', to: '0', unit: '칸', href: '#glocare' },
-  { project: '글로케어', problem: '이력서 창 하나 여는 데 4초 넘게 걸렸어요', from: '4.41', to: '2.33', unit: '초', href: '#glocare' },
+  { project: '글로케어', problem: '직원이 교육생 진행 단계를 하나하나 켜고 있었어요', to: '기록으로 자동 판정', href: '#glocare' },
   { project: 'FINCH', problem: '백엔드 API가 나오기 전에는 화면을 만들 수 없었어요', to: 'API 계약 · 목 서버', href: '/work/finch' },
   { project: 'PinLog', problem: '검색 결과가 뜰 때 글씨체가 한 번 깜빡였어요', from: '913', to: '149', unit: 'ms', href: '/work/pinlog' },
 ];
@@ -123,7 +122,7 @@ export const decisions: Decision[] = [
     question: '진행 단계를 무엇으로 판정할까',
     rejected: '옛 단계의 이름만 바꿔 유지 — 비자 진행이 큰 단계에서 보이지 않음',
     chosen: '결제 · 교육원 배정 · 날짜 · 문자 기록에서 큰 단계 9개를 계산 — 직원이 켜는 표시 대신 실제 기록이 단계가 됨',
-    result: '직원이 켜고 끄던 칸 14 → 0',
+    result: '직원이 켜고 끄던 칸이 없어짐',
     share: '판정 후보 · 코드 · 테스트는 AI 에이전트, 기준 선택은 직접',
   },
   {
@@ -169,7 +168,6 @@ export const decisions: Decision[] = [
 export const glocareBars = [
   { key: 'glocare-dashboard', note: '배포 사이트 · 10회 중앙값' },
   { key: 'glocare-list', note: '같은 PC · 5회 중앙값 · 개선 여러 건을 합친 효과' },
-  { key: 'glocare-resume', note: '같은 PC · 개선 두 건만 되돌린 판과 비교' },
 ];
 /** 글로케어 블록 아래 작업 규모 한 줄. projects.ts 의 Metric key */
 export const glocareScale = ['glocare-mr', 'glocare-jira'];

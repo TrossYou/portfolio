@@ -6,16 +6,14 @@ import { glocareBars, glocareScale } from '@data/site';
 const num = (v?: string) => Number((v ?? '').replace(/[^0-9.]/g, ''));
 const defined = (m: Metric | undefined): m is Metric => m !== undefined;
 
-/** 글로케어: 소개 · 스위치 14개 그림 · 속도 막대 · 작업 규모 */
+/** 글로케어: 소개 · 속도 막대 · 작업 규모 */
 export default function GlocareBlock() {
   const p = projects.find((x) => x.slug === 'glocare');
-  const stage = findMetric('glocare-stage');
   const bars = glocareBars
     .map((b) => ({ m: findMetric(b.key), note: b.note }))
     .filter((b): b is { m: Metric; note: string } => defined(b.m));
   const scale = glocareScale.map(findMetric).filter(defined);
-  if (!p || !stage) return null;
-  const toggles = Number(stage.from);
+  if (!p) return null;
 
   return (
     <div id="glocare" className="glocare">
@@ -39,25 +37,6 @@ export default function GlocareBlock() {
       ) : null}
 
       <div className="glocare__cards">
-        <div className="ty-card gcard">
-          <span className="gcard__kicker">수동 업무 자동화</span>
-          <strong className="gcard__title">결제 · 배정 기록이 쌓이면 진행 단계가 스스로 바뀌게</strong>
-          <div className="toggles" aria-hidden="true">
-            {Array.from({ length: toggles }, (_, i) => (
-              <i key={i} />
-            ))}
-          </div>
-          <div className="gcard__fromto">
-            <span className="gcard__from">{stage.from}</span>
-            <span className="gcard__arrow" aria-hidden="true">
-              →
-            </span>
-            <span className="gcard__to">{stage.value}</span>
-            <span className="gcard__unit">직원이 직접 켜는 칸</span>
-          </div>
-          <span className="gcard__basis">기준 · 옛 화면과 새 화면에서 직원이 직접 켜는 칸 수</span>
-        </div>
-
         <div className="ty-card gcard">
           <span className="gcard__kicker">속도</span>
           <strong className="gcard__title">AI가 비교를 접자고 할 때 다시 재게 하고, 숫자로 확인된 것만 남겼습니다</strong>

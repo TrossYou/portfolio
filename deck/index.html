@@ -26,7 +26,7 @@
   .s-cover figcaption { font-family: var(--font-num); font-size: 19px; color: var(--muted); margin-top: 12px; }
 
   /* 2 나 */
-  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 72px; }
+  .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-top: 72px; }
   .stat { background: var(--surface); border: var(--border-hair) solid var(--line); border-radius: var(--radius-lg); padding: 40px 44px 44px; }
   .stat .top { font-family: var(--font-num); font-size: 40px; color: var(--muted); margin-top: 26px; line-height: 1; white-space: nowrap; }
   .stat .top.txt { font-family: var(--font-sans); font-size: 34px; }
@@ -90,6 +90,8 @@
   .crow .b.pre { background: var(--track); }
   .crow .b.post { background: var(--accent); }
   .crow .b span { font-family: var(--font-num); font-size: 18px; margin-left: 10px; white-space: nowrap; transform: translateX(100%); padding-left: 10px; }
+  .crow .b > i { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
+  .crow .why { font-size: 19px; line-height: 28px; color: var(--muted); margin: 10px 0 0; }
   .chart .src { font-size: 19px; line-height: 28px; color: var(--muted); margin-top: 30px; }
   .legend { display: flex; gap: 26px; font-size: 20px; color: var(--muted); margin-bottom: 26px; }
   .legend i { display: inline-block; width: 18px; height: 18px; border-radius: 4px; vertical-align: -2px; margin-right: 8px; }
@@ -182,16 +184,10 @@
   <h2 class="title">문제를 고치고, 바뀐 것은 숫자로 확인합니다</h2>
   <div class="stats">
     <div class="stat">
-      <p class="eyebrow">글로케어 · 업무 자동화</p>
-      <div class="top">14칸 →</div>
-      <div class="big">0<small>칸</small></div>
-      <div class="lbl">직원이 직접 켜던 진행 단계 칸.<br>결제 · 배정 기록이 쌓이면 스스로 바뀜</div>
-    </div>
-    <div class="stat">
       <p class="eyebrow">글로케어 · 속도</p>
-      <div class="top">4.41초 →</div>
-      <div class="big">2.33<small>초</small></div>
-      <div class="lbl">이력서 창이 그려지는 시간.<br>화면 밀림(CLS)도 0.55 → 0</div>
+      <div class="top">1.16초 →</div>
+      <div class="big">0.68<small>초</small></div>
+      <div class="lbl">관리자 화면 교육생 목록이 그려지는 시간<br>(같은 PC · 같은 DB, Lighthouse 5회 중앙값)</div>
     </div>
     <div class="stat">
       <p class="eyebrow">PinLog · 깜빡임</p>
@@ -385,14 +381,10 @@
     <div class="left">
       <p class="eyebrow"><b>글로케어</b> · 01 업무 자동화</p>
       <h2 class="title">직원이 직접 켜던 진행 단계를 이미 쌓인 기록으로 자동 판정합니다</h2>
-      <div class="nums">
-        <div><div class="ba xl"><span class="from">14</span><span class="arrow">→</span><span class="to">0</span></div><p class="num-label">직원이 직접 켜고 끄던<br>진행 단계 칸</p></div>
-        <div><div class="ba xl"><span class="from">74</span><span class="arrow">→</span><span class="to">2</span></div><p class="num-label">학습이 멈춘 교육생을<br>찾는 클릭</p></div>
-      </div>
       <ul class="psr">
         <li><span class="k">문제</span><span class="v">옛 관리자 페이지는 교육생 웹의 값이 넘어오지 않아 직원이 단계를 수동으로 입력</span></li>
         <li><span class="k">해결</span><span class="v">결제 · 배정 기록으로 단계를 판정하고, 학습이 멈춘 교육생은 목록 필터 하나로</span></li>
-        <li><span class="k me">내 몫</span><span class="v">에이전트가 낸 판정 기준 · 대상 안을 검토해 고르고, 전후 클릭을 재서 확인</span></li>
+        <li><span class="k me">내 몫</span><span class="v">에이전트가 낸 판정 기준 · 대상 안을 검토해 고름</span></li>
       </ul>
     </div>
     <div class="right">
@@ -409,9 +401,8 @@
     <div class="left">
       <p class="eyebrow"><b>글로케어</b> · 02 화면</p>
       <h2 class="title">다음 업무로 가는 길은 짧게, 휴대폰에서도 화면이 넘치지 않게</h2>
-      <div class="nums">
-        <div><div class="ba xl"><span class="from">4</span><span class="arrow">→</span><span class="to">1</span></div><p class="num-label">교육생 상세에서<br>문자 보내기까지 클릭</p></div>
-        <div><div class="ba xl"><span class="from">12</span><span class="arrow">→</span><span class="to">3</span></div><p class="num-label">375px에서 가로로 넘치는<br>화면(63개 중)</p></div>
+      <div class="nums one">
+        <div><div class="ba xl"><span class="from">12</span><span class="arrow">→</span><span class="to">3</span></div><p class="num-label">375px에서 가로로 넘치는 화면(63개 중)</p></div>
       </div>
       <ul class="psr">
         <li><span class="k">문제</span><span class="v">상세를 본 뒤 다른 메뉴로 옮겨 같은 교육생을 다시 찾아야 했고, 휴대폰에선 화면이 옆으로 넘침</span></li>
@@ -433,9 +424,6 @@
     <div class="left">
       <p class="eyebrow"><b>글로케어</b> · 03 속도</p>
       <h2 class="title">AI가 비교를 접자고 할 때 다시 재게 하고, 숫자로 확인된 것만 남겼습니다</h2>
-      <div class="nums one">
-        <div><div class="ba xl"><span class="from">4.41</span><span class="arrow">→</span><span class="to">2.33</span><span class="unit">초</span></div><p class="num-label">이력서 창이 그려지는 시간 · 화면 밀림(CLS) 0.55 → 0</p></div>
-      </div>
       <ul class="psr">
         <li><span class="k">문제</span><span class="v">관리자 화면 여러 곳의 로딩이 길었고, 잴 때마다 값이 흔들려 개선인지 알 수 없었음</span></li>
         <li><span class="k">해결</span><span class="v">대시보드는 통계를 탭으로 나누고, 교육생 목록은 서버가 화면을 나눠 보내게 함</span></li>
@@ -456,12 +444,7 @@
           <div class="b pre" style="width:100%"></div>
           <div class="b post" style="width:58.6%"></div>
         </div>
-        <div class="crow">
-          <div class="lab"><span>이력서 창이 그려지는 시간</span><span class="v">4.41 → 2.33초</span></div>
-          <div class="b pre" style="width:100%"></div>
-          <div class="b post" style="width:52.8%"></div>
-        </div>
-        <p class="src">막대가 짧을수록 빠름 · 대시보드는 배포 사이트 10회, 나머지는 같은 PC · 같은 DB에서 5회 중앙값</p>
+        <p class="src">막대가 짧을수록 빠름 · 대시보드는 배포 사이트 10회, 목록은 같은 PC · 같은 DB에서 5회 중앙값</p>
       </div>
     </div>
   </div>
@@ -473,36 +456,34 @@
   <div class="case">
     <div class="left">
       <p class="eyebrow"><b>글로케어</b> · 04 CI</p>
-      <h2 class="title">CI가 느린 이유를 두 번 물었고,<br>두 번 다 원인은 실행보다 대기였습니다</h2>
+      <h2 class="title">팀의 개발 서버와 CI를 맡아,<br>머지 전에 실패를 걸렀습니다</h2>
       <div class="nums one">
-        <div><div class="ba xl"><span class="from">31</span><span class="arrow">→</span><span class="to">6</span><span class="unit">초</span></div><p class="num-label">관리자 화면 검사 잡의 타입 검사 시간</p></div>
+        <div><div class="ba xl"><span class="to">34</span><span class="unit">건</span></div><p class="num-label">MR 검사가 main 머지 전에 막은 실패<br>그중 빌드 깨짐 · 권한 확인 누락 · 접근성 등 코드 문제 6건</p></div>
       </div>
       <ul class="psr">
-        <li><span class="k">문제</span><span class="v">파이프라인이 오래 걸려, 처음엔 설치 · 빌드를 의심함</span></li>
-        <li><span class="k">해결</span><span class="v">단계별 시간을 모아 판정하게 하니 원인은 대기 · 겹침. 동시 실행을 늘리고 타입 검사 증분 기록을 캐시에 둠</span></li>
-        <li><span class="k me">내 몫</span><span class="v">원인을 묻고 확인 방법을 지시, 다음 파이프라인 숫자로 확인</span></li>
+        <li><span class="k">문제</span><span class="v">팀 규칙은 「CI 통과가 머지 조건」인데, 실제로는 CI 파일 · 러너가 없고 머지 조건도 꺼져 있었음</span></li>
+        <li><span class="k">해결</span><span class="v">개발 서버(EC2 · Docker · nginx)에 MR 검사와 main 자동 배포를 붙이고, 검사 통과 · 리뷰 스레드 해결을 머지 조건으로 켬</span></li>
+        <li><span class="k me">내 몫</span><span class="v">구성의 전제를 정하고 에이전트 안을 승인, 머지 조건은 다른 팀에 확인한 뒤 직접 켬</span></li>
       </ul>
     </div>
     <div class="right">
       <div class="chart">
-        <h4>바꾸기 전과 뒤</h4>
-        <div class="legend"><span><i style="background:var(--track)"></i>전</span><span><i style="background:var(--accent)"></i>후</span></div>
+        <h4>막은 실패 34건의 원인</h4>
         <div class="crow">
-          <div class="lab"><span>파이프라인 전체 · 동시 실행 늘림</span><span class="v">181 → 122초</span></div>
-          <div class="b pre" style="width:100%"></div>
-          <div class="b post" style="width:67.4%"></div>
+          <div class="lab"><span>코드 문제</span><span class="v">6건</span></div>
+          <div class="b pre"><i style="width:17.6%"></i></div>
+          <p class="why">빌드 깨짐 1 · 권한 확인 누락 2 · 접근성 1<br>화면 부품 테스트가 서버 코드를 불러와 깨짐 2</p>
         </div>
         <div class="crow">
-          <div class="lab"><span>관리자 화면 검사 잡 · 증분 기록 캐시</span><span class="v">283 → 248초</span></div>
-          <div class="b pre" style="width:100%"></div>
-          <div class="b post" style="width:87.6%"></div>
+          <div class="lab"><span>팀 규칙 위반</span><span class="v">11건</span></div>
+          <div class="b pre"><i style="width:32.4%"></i></div>
+          <p class="why">위험한 SQL에 이유 주석이 없음 5 · 화면 문구 규칙 6</p>
         </div>
         <div class="crow">
-          <div class="lab"><span>그 안의 타입 검사</span><span class="v">31 → 6초</span></div>
-          <div class="b pre" style="width:100%"></div>
-          <div class="b post" style="width:19.4%"></div>
+          <div class="lab"><span>테스트 자체 문제</span><span class="v">17건</span></div>
+          <div class="b pre"><i style="width:50%"></i></div>
         </div>
-        <p class="src">막대는 항목마다 바꾸기 전 값을 100으로 둔 비율 · 검사 잡의 후 값은 같은 커밋 재실행 중앙값</p>
+        <p class="src">2026.10.24 ~ 11.22, 머지된 MR 1,035개 중 31개에서 나온 실패<br>막대는 34건 중 비율</p>
       </div>
     </div>
   </div>

@@ -127,15 +127,13 @@
   .why-t { display: flex; flex-direction: column; gap: 12px; height: 599px; } /* 왼쪽 구조도 551 + 범례 48과 아래 끝을 맞춤 */
   .why-t .r { flex: 1; display: flex; flex-direction: column; justify-content: center; background: var(--surface); border: var(--border-hair) solid var(--line); border-radius: var(--radius-md); padding: 12px 24px; }
   .why-t .r.hi { flex: 2.4; background: var(--tint); border-color: transparent; justify-content: flex-start; padding: 16px 24px; }
-  .q4 { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 6px; flex: 1; }
-  .q4 .q:nth-child(even) { border-left: 1px solid var(--tint-strong); }
-  .q4 .q.n { border-top: 1px solid var(--tint-strong); }
-  .q4 .q { padding: 8px 18px; display: flex; flex-direction: column; justify-content: center; }
-  .q4 .ql { font-size: 16px; line-height: 22px; font-weight: 700; color: var(--accent-text); }
-  .q4 .q p { margin: 2px 0 0; font-size: 18px; line-height: 26px; color: var(--ink-soft); }
-  .q4 .q.n { align-items: flex-start; text-align: left; }
-  .q4 .q.n .ba { font-size: 44px; }
-  .q4 .q.n p { font-size: 17px; line-height: 24px; color: var(--muted); margin-top: 4px; }
+  .q3 { display: grid; grid-template-columns: 1.25fr 1fr 0.85fr; gap: 0; margin-top: 12px; flex: 1; border-top: 1px solid var(--tint-strong); }
+  .q3 .q { padding: 12px 16px 4px; display: flex; flex-direction: column; justify-content: flex-start; }
+  .q3 .q:first-child { padding-left: 0; }
+  .q3 .q + .q { border-left: 1px solid var(--tint-strong); }
+  .q3 .q .ba { font-size: 44px; }
+  .why-t .r .q3 .ql { font-size: 18px; line-height: 26px; font-weight: 700; color: var(--accent-text); margin-top: 8px; }
+  .why-t .r .q3 .q p { margin: 4px 0 0; font-size: 16px; line-height: 23px; color: var(--muted); }
   .why-t .r b { font-size: 21px; line-height: 30px; display: block; }
   .why-t .r p { margin: 4px 0 0; font-size: 19px; line-height: 28px; color: var(--ink-soft); }
   .legend2 { display: flex; gap: 28px; font-size: 19px; line-height: 28px; color: var(--muted); margin-top: 10px; }
@@ -484,8 +482,8 @@
       <div class="box"><h3>설계 판단 · 문제 해결</h3>
         <ul class="dash">
           <li>진행 단계 판정 · 권한 단위 · 다른 언어 저장 실패 시<br>공개 여부를 <b>안을 비교해 정함</b><span class="ref">p.10</span></li>
-          <li><b>로딩 개선</b> — 이력서 창이 뜨는 시간 4.41 → 2.33초<span class="ref">p.11</span></li>
-          <li><b>CI가 느린 원인이 대기임을 찾음</b> — MR 검사 시간 181 → 122초<span class="ref">p.07</span></li>
+          <li><b>로딩 개선</b> — 다시 재서 남길 것과 되돌릴 것을 정함<span class="ref">p.11</span></li>
+          <li><b>머지 전 검사가 실패 34건을 막음</b> — 그중 코드 문제 6건<span class="ref">p.07</span></li>
         </ul></div>
       <div class="box"><h3>결과와 배운 점</h3>
         <ul class="dash">
@@ -505,19 +503,19 @@
   <div class="map">
     <div class="col">
       <p class="glab">직접 구현한 기능<small>화면 · 서버 액션</small></p>
-      <div class="tile"><b><span>교육생 목록 · 상세<span class="ref">p.08</span></span><em>문자 4 → 1클릭</em></b><span class="d">목록 · 상세 탭 · 학습 현황을 만들고<br>상세에서 문자 · 결제로 바로 가게 함</span></div>
-      <div class="tile"><b><span>진행 단계 판정<span class="ref">p.10</span></span><em>14 → 0칸</em></b><span class="d">판정 기준을 정하고 결제 · 배정 · 문자<br>기록으로 큰 단계 9개를 계산하게 함</span></div>
+      <div class="tile"><b><span>교육생 목록 · 상세<span class="ref">p.08</span></span></b><span class="d">목록 · 상세 탭 · 학습 현황을 만들고<br>상세에서 문자 · 결제로 바로 가게 함</span></div>
+      <div class="tile"><b><span>진행 단계 판정<span class="ref">p.10</span></span></b><span class="d">판정 기준을 정하고 결제 · 배정 · 문자<br>기록으로 큰 단계 9개를 계산하게 함</span></div>
       <div class="tile"><b><span>직원 계정 · 역할별 권한<span class="ref">p.10</span></span><em>DB 설계에 반영</em></b><span class="d">직원 계정 · 권한 작업을 맡고<br>역할별 권한을 DB 담당에게 제안</span></div>
       <div class="tile"><b><span>결제 · 환불 기록</span></b><span class="d">입금 · 환불 손 기록의 수정 · 삭제<br>환불 뒤 교육생 처리 · 환불 수단과 증빙<br>웰컴팩 결제 요청 보내기</span></div>
     </div>
     <div class="col">
       <p class="glab">범위와 기준을 정한 일</p>
       <div class="tile"><b><span>화면 개편<span class="ref">p.09</span></span><em>잘리는 화면 12 → 3</em></b><span class="d">범위 · 방향을 정하고 시안을 고르고<br>미리보기에서 고칠 곳을 짚음</span></div>
-      <div class="tile"><b><span>로딩 개선<span class="ref">p.11</span></span><em>4.41 → 2.33초</em></b><span class="d">다시 재게 하고 남길 것과<br>되돌릴 것을 정함</span></div>
+      <div class="tile"><b><span>로딩 개선<span class="ref">p.11</span></span></b><span class="d">다시 재게 하고 남길 것과<br>되돌릴 것을 정함</span></div>
       <div class="tile"><b><span>요구사항 기준</span></b><span class="d">기준 문서를 팀 기능명세 시트에 맞추고<br>명세에 없는 기능을 깎음</span></div>
       <div class="tile"><b><span>회사 이관 준비</span></b><span class="d">이관 조건을 알리고<br>점검 · 조사 범위를 정함</span></div>
       <p class="glab next">운영한 것</p>
-      <div class="tile"><b><span>개발 서버 · CI<span class="ref">p.07</span></span><em>181 → 122초</em></b><span class="d">서버 · MR 검사를 구성 · 운영하고<br>머지 조건을 켬</span></div>
+      <div class="tile"><b><span>개발 서버 · CI<span class="ref">p.07</span></span><em>막은 실패 34건</em></b><span class="d">서버 · MR 검사를 구성 · 운영하고<br>머지 조건을 켬</span></div>
     </div>
     <div class="scale">
       <div class="row"><div class="top"><span class="n">285</span><span class="t">머지된 내 MR<small>팀 전체 1,246건 중 23%</small></span></div><div class="bar"><i style="width:22.9%"></i><em style="left:16.7%"></em></div></div>
@@ -534,7 +532,7 @@
 <section class="slide">
   <div class="sec"><span class="en">PROJECT 01</span><span class="bar"></span><span class="ko">② 구조와 인프라</span></div>
   <h2 class="h">서비스 구조와 인프라</h2>
-  <p class="sub">팀의 개발 서버 · CI를 맡아 구성하고, <b>CI가 느린 원인을 찾아 MR 검사 시간 181 → 122초</b></p>
+  <p class="sub">팀의 개발 서버와 GitLab CI를 맡아 구성하고, <b>MR 검사로 main 머지 전에 실패 34건을 막음</b></p>
   <div class="arch">
     <div>
       <svg width="1000" height="551" viewBox="0 0 1180 650" xmlns="http://www.w3.org/2000/svg" style="font-family: var(--font-sans); display:block">
@@ -602,13 +600,11 @@
     <div class="why-t">
       <div class="r"><b>nginx로 경로 분리</b><p>에이전트가 제안한 Caddy와 비교해 결정</p></div>
       <div class="r"><b>CI 검사 · 머지 조건</b><p>검사 통과와 리뷰 스레드 해결이 끝나야 머지되게 설정</p></div>
-      <div class="r"><b>MR 검사가 main 전에 막은 실패 12건</b><p>머지된 MR 597개 중 <span style="color:var(--muted)">· 10.24 ~ 11.10 · 에이전트 집계</span></p></div>
-      <div class="r hi"><b>CI 대기 시간 단축</b>
-        <div class="q4">
-          <div class="q"><span class="ql">원인</span><p>빌드가 아니라<br>차례를 기다리는 시간</p></div>
-          <div class="q"><span class="ql">조치</span><p>동시 실행 수를 늘리고<br>타입 검사 결과를 캐시에</p></div>
-          <div class="q n"><div class="ba"><span class="from">181</span><span class="arrow">→</span><span class="to">122</span><span class="unit">초</span></div><p>MR 검사 전체</p></div>
-          <div class="q n"><div class="ba"><span class="from">31</span><span class="arrow">→</span><span class="to">6</span><span class="unit">초</span></div><p>그중 타입 검사(같은 커밋 재실행)</p></div>
+      <div class="r hi"><b>MR 검사가 main 머지 전에 막은 실패 34건</b><p>머지된 MR 1,035개 중 31개에서 <span style="color:var(--muted)">· 2026.10.24 ~ 11.22</span></p>
+        <div class="q3">
+          <div class="q"><div class="ba"><span class="to">6</span><span class="unit">건</span></div><span class="ql">코드 문제</span><p>빌드 깨짐 1 · 권한 확인 누락 2 · 접근성 1 · 화면 부품 테스트가 서버 코드를 불러와 깨짐 2</p></div>
+          <div class="q"><div class="ba"><span class="to">11</span><span class="unit">건</span></div><span class="ql">팀 규칙 위반</span><p>위험한 SQL에 이유 주석 없음 5 · 화면 문구 규칙 6</p></div>
+          <div class="q"><div class="ba"><span class="to">17</span><span class="unit">건</span></div><span class="ql">테스트 자체 문제</span></div>
         </div></div>
     </div>
   </div>
@@ -625,11 +621,11 @@
       <div class="shot"><img src="../assets/glocare/admin-student-records.jpg" alt="교육생 상세 기록"><span class="tag">더미 데이터</span></div>
       <h3>교육생 진행 단계 자동 판정<span class="ref">p.10</span></h3>
       <div class="fb">
-        <div class="numc"><div class="ba"><span class="from">14</span><span class="arrow">→</span><span class="to">0</span><span class="unit">칸</span></div><p>직원이 손으로 켜고 끄던 진행 단계 칸</p></div>
+        <div class="numc"><div class="ba"><span class="to">9</span><span class="unit">단계</span></div><p>직원이 표시하지 않아도 기록에서 판정하는 큰 단계</p></div>
         <ul class="dash">
           <li>옛 관리자 웹은 데이터가 이어지지 않아 직원이 단계를 직접 표시</li>
-          <li>결제 · 배정 · 문자 기록으로 <b>큰 단계 9개를 자동 계산</b></li>
-          <li>학습이 멈춘 교육생 찾기는 목록 필터 하나로 — <b>클릭 74 → 2</b></li>
+          <li>결제 · 배정 · 문자 기록이 쌓이면 <b>단계가 스스로 바뀜</b></li>
+          <li>학습이 멈춘 교육생 찾기는 목록 필터 하나로</li>
         </ul>
       </div>
     </div>
@@ -640,10 +636,11 @@
       </div>
       <h3>교육생 상세에서 문자 바로 보내기</h3>
       <div class="fb">
-        <div class="numc"><div class="ba"><span class="from">4</span><span class="arrow">→</span><span class="to">1</span><span class="unit">클릭</span></div><p>상세에서 그 교육생에게 문자 보내기</p></div>
+        <div class="numc"><div class="ba"><span class="to">13</span><span class="unit">개</span></div><p>문자 문구에서 교육생마다 DB 값으로 자동으로 채우는 자리</p></div>
         <ul class="dash">
-          <li>번호를 다시 입력해 보내던 4클릭을 <b>상세의 버튼 하나로</b></li>
-          <li>이미 탭에 있던 기능은 두고 <b>빠져 있던 문자 · 결제만</b> 더함</li>
+          <li>{이름} · {교육원명} · {개강일} 같은 자리는 자동, 그 밖의 { }는 직원이 입력</li>
+          <li>본문에서 「{」를 치면 <b>쓸 수 있는 값 목록이 뜨게</b> 요구 — 구현은 AI 에이전트</li>
+          <li>이미 탭에 있던 기능은 두고 <b>빠져 있던 문자 · 결제만</b> 상세에 더함</li>
         </ul>
       </div>
     </div>
@@ -704,7 +701,7 @@
       <ul class="dash">
         <li>「취업중 · 근무중」은 글로케어 직원으로<br>일한다는 뜻으로 읽혀 이름을 다시 정함</li>
       </ul>
-      <p class="out"><b>결과</b>직원이 켜고 끄던 칸 14 → 0</p>
+      <p class="out"><b>결과</b>직원이 켜고 끄던 칸이 없어짐</p>
     </div>
     <div class="dcard">
       <span class="q-no">DECISION 2</span>
@@ -766,13 +763,10 @@
     </div>
     <div class="res">
       <h3><span class="no">4</span>얼마나 좋아졌나</h3>
-      <div class="stat"><div class="ba lg"><span class="from">4.41</span><span class="arrow">→</span><span class="to">2.33</span><span class="unit">초</span></div>
-      <p class="num-label">이력서 창이 그려지는 시간 · 화면 밀림(CLS) 0.55 → 0</p></div>
       <div class="bleg"><span><i class="pre"></i>개선 전</span><span><i class="post"></i>개선 후</span></div>
       <div class="crow"><div class="lab"><span>대시보드 첫 화면 응답</span><span class="v">1,300 → 659ms</span></div><div class="b pre" style="width:100%"></div><div class="b post" style="width:50.7%"></div></div>
       <div class="crow"><div class="lab"><span>교육생 목록이 그려지는 시간</span><span class="v">1.16 → 0.68초</span></div><div class="b pre" style="width:100%"></div><div class="b post" style="width:58.6%"></div></div>
-      <div class="crow"><div class="lab"><span>이력서 창이 그려지는 시간</span><span class="v">4.41 → 2.33초</span></div><div class="b pre" style="width:100%"></div><div class="b post" style="width:52.8%"></div></div>
-      <p class="how">잰 방법 — 대시보드는 배포 사이트 중앙값(전 3회 · 후 10회)<br>목록 · 이력서 창은 같은 PC · 같은 개발 DB에서 Lighthouse로 잰 중앙값</p>
+      <p class="how">잰 방법 — 대시보드는 배포 사이트 중앙값(전 3회 · 후 10회)<br>목록은 같은 PC · 같은 개발 DB에서 Lighthouse로 잰 중앙값</p>
     </div>
   </div>
   <div class="pager">11 / 19</div>
@@ -878,7 +872,7 @@
   <p class="sub">기능 · QA · 측정 · 인프라 · 리뷰에서 <b>에이전트가 낸 것을 보고 직접 정함</b></p>
   <div class="jt2">
     <div class="jh"><span></span><span>에이전트가 낸 것</span><span></span><span>직접 판단</span><span>결과</span></div>
-    <div class="jr"><span><span class="kd">기능</span></span><p class="ag">진행 단계 판정 초안이 옛 서비스처럼 잘게 나뉨</p><span class="ar">→</span><p class="me"><b>실제 기록으로 판정하는 큰 단계 9개</b>로 다시 짜게 함</p><p class="rs"><b>14 → 0칸</b><span>직원이 손으로 켜고 끄던 단계 칸</span></p></div>
+    <div class="jr"><span><span class="kd">기능</span></span><p class="ag">진행 단계 판정 초안이 옛 서비스처럼 잘게 나뉨</p><span class="ar">→</span><p class="me"><b>실제 기록으로 판정하는 큰 단계 9개</b>로 다시 짜게 함</p><p class="rs"><span>직원이 손으로 켜고 끄던 단계 칸이 없어짐</span></p></div>
     <div class="jr"><span><span class="kd">QA</span></span><p class="ag">모달 틀 개편을 그대로 MR로 올리려 함</p><span class="ar">→</span><p class="me">올리기 전 <b>모든 모달에 적용됐는지</b> 다시 보게 함</p><p class="rs"><b>놓친 화면 발견</b><span>처음 훑을 때 빠진 곳을 함께 고침</span></p></div>
     <div class="jr"><span><span class="kd">측정</span></span><p class="ag">전 값을 다시 잴 수 없으니 비교를 닫자고 함</p><span class="ar">→</span><p class="me"><b>「10회씩 다시」</b> — 손대지 않은 화면을 대조군으로</p><p class="rs"><b>1,300 → 659ms</b><span>대시보드 첫 화면 응답</span></p></div>
     <div class="jr"><span><span class="kd">인프라</span></span><p class="ag">앞단 웹 서버로 Caddy를 제안</p><span class="ar">→</span><p class="me">실무에서 더 쓰는 <b>nginx와 비교</b>하게 함</p><p class="rs"><b>nginx로 결정</b><span>멘토가 /admin 주소로 확인</span></p></div>

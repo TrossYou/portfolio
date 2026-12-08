@@ -26,7 +26,7 @@ export default function Home() {
 
       <div id="how" className="band">
         <div className="wrap">
-          <Section id="how-inner" eyebrow="일하는 방식" title="프로젝트마다 AI와 일을 나누는 폭을 한 단계씩 넓혔습니다">
+          <Section id="how-inner" eyebrow="일하는 방식" title="프로젝트마다 AI와 일을 나누는 폭을 한 단계씩 넓힘">
             <WorkStages />
             <a className="ty-btn ty-btn--link" href={withBase('/harness')}>
               AI 팀을 어떻게 운영했는지 자세히 →
@@ -43,11 +43,11 @@ export default function Home() {
           ))}
         </div>
 
-        <Section id="decisions" eyebrow="설계 판단" title="기능보다 먼저 기준을 정했습니다">
+        <Section id="decisions" eyebrow="설계 판단" title="기능보다 먼저 기준을 정함">
           <Decisions />
         </Section>
 
-        <Section id="trust" eyebrow="AI가 쓴 코드를 믿는 법" title="그냥 믿지 않고, 네 번 거릅니다">
+        <Section id="trust" eyebrow="AI가 쓴 코드를 믿는 법" title="그냥 믿지 않고, 네 번 거름">
           <ol className="checks">
             {checks.map((c, i) => (
               <li key={c.title} className="check">

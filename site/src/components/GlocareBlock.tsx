@@ -39,7 +39,7 @@ export default function GlocareBlock() {
       <div className="glocare__cards">
         <div className="ty-card gcard">
           <span className="gcard__kicker">속도</span>
-          <strong className="gcard__title">AI가 비교를 접자고 할 때 다시 재게 하고, 숫자로 확인된 것만 남겼습니다</strong>
+          <strong className="gcard__title">AI가 비교를 접자고 할 때 다시 재게 하고, 숫자로 확인된 것만 남김</strong>
           <ul className="bars">
             {bars.map(({ m, note }) => {
               const pct = Math.round((num(m.value) / num(m.from)) * 100);

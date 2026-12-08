@@ -75,7 +75,7 @@ export default function Home() {
         <section id="contact" className="contact">
           <div className="contact__text">
             <h2 className="contact__title">함께 일할 자리가 있다면</h2>
-            <span className="contact__sub">메일이 가장 빠릅니다</span>
+            <span className="contact__sub">메일이 가장 빠름</span>
           </div>
           <Contact />
         </section>

@@ -17,7 +17,7 @@ export const person = {
    */
   title: ['기준을 먼저 정하고,', '바뀐 것은 숫자로 확인하는', '프론트엔드 개발자'] as const,
   /** 큰 글씨 아래 한 문장. 장표 자기소개와 같은 뜻 */
-  lead: '화면이 느리거나 업무가 번거로운 곳을 찾으면 바꾸기 전과 뒤를 재고, 같은 조건에서 다시 재서 확인된 것만 개선으로 남깁니다. 구현은 AI 에이전트에게 나눠 맡기고, 무엇을 만들지와 어떤 기준으로 동작할지는 직접 정합니다.',
+  lead: '화면이 느리거나 업무가 번거로운 곳을 찾으면 바꾸기 전과 뒤를 재고, 같은 조건에서 다시 재서 확인된 것만 개선으로 남기고, 구현은 AI 에이전트에게 나눠 맡기되 무엇을 만들지와 어떤 기준으로 동작할지는 직접 정함',
   /** 검색 · 공유 미리보기 한 줄 */
   summary: '기준을 먼저 정하고, 바뀐 것은 숫자로 확인하는 프론트엔드 개발자',
   /** 이력 섹션의 사실 격자 */
@@ -57,31 +57,31 @@ export const historyKinds: TimelineKind[] = ['교육', '자격', '수상', '활�
 export type Found = { project: string; problem: string; from?: string; to: string; unit?: string; href: string };
 
 export const found: Found[] = [
-  { project: '글로케어', problem: '직원이 교육생 진행 단계를 하나하나 켜고 있었어요', to: '기록으로 자동 판정', href: '#glocare' },
-  { project: 'FINCH', problem: '백엔드 API가 나오기 전에는 화면을 만들 수 없었어요', to: 'API 계약 · 목 서버', href: '/work/finch' },
-  { project: 'PinLog', problem: '검색 결과가 뜰 때 글씨체가 한 번 깜빡였어요', from: '913', to: '149', unit: 'ms', href: '/work/pinlog' },
+  { project: '글로케어', problem: '직원이 교육생 진행 단계를 하나하나 켜고 있었음', to: '기록으로 자동 판정', href: '#glocare' },
+  { project: 'FINCH', problem: '백엔드 API가 나오기 전에는 화면을 만들 수 없었음', to: 'API 계약 · 목 서버', href: '/work/finch' },
+  { project: 'PinLog', problem: '검색 결과가 뜰 때 글씨체가 한 번 깜빡였음', from: '913', to: '149', unit: 'ms', href: '/work/pinlog' },
 ];
 
 export type Stage = { when: string; title: string; body: string; kind: 'solo' | 'one' | 'roles' | 'team' };
 
 export const stages: Stage[] = [
-  { when: '~ 2025', title: '직접 코딩', body: '음악 SNS, 중고 악기 거래, 운영체제 스케줄러까지 손으로 짰습니다.', kind: 'solo' },
+  { when: '~ 2025', title: '직접 코딩', body: '음악 SNS, 중고 악기 거래, 운영체제 스케줄러까지 손으로 짬', kind: 'solo' },
   {
     when: '2026.07 · PinLog',
     title: 'AI와 한 작업씩',
-    body: '규칙 문서를 두고 하나씩 지시하다가, 커밋 전에 보고받고 승인하는 절차를 거쳐 여럿을 동시에 돌렸습니다.',
+    body: '규칙 문서를 두고 하나씩 지시하다가, 커밋 전에 보고받고 승인하는 절차를 거쳐 여럿을 동시에 돌림',
     kind: 'one',
   },
   {
     when: '2026.08 · FINCH',
     title: '역할을 나눔',
-    body: '작업을 지시하고 검토하는 대화와, 모르는 개념을 공부하는 대화를 따로 뒀습니다.',
+    body: '작업을 지시하고 검토하는 대화와, 모르는 개념을 공부하는 대화를 따로 둠',
     kind: 'roles',
   },
   {
     when: '2026.10 · 글로케어',
     title: 'AI 팀을 운영',
-    body: '배분 · 감시 · 리뷰 세션과 기능 세션 최대 5개. 합치기 · 지우기 · 배포는 제가 허가해야 진행됩니다.',
+    body: '배분 · 감시 · 리뷰 세션과 기능 세션 최대 5개, 합치기 · 지우기 · 배포는 직접 허가해야 진행됨',
     kind: 'team',
   },
 ];
@@ -91,10 +91,10 @@ export const stages: Stage[] = [
  * 근거: case-studies/harness.md 「팀 리뷰」 · 「리뷰는 코드 발췌로」, glocare.md CI 장
  */
 export const checks = [
-  { title: '올리기 전에 체크리스트로 검사', body: '실패했을 때의 처리와 범위 밖 값까지 체크리스트대로 보고, 고친 뒤에 올립니다.' },
-  { title: '테스트도 함께 올려 CI로', body: '기능과 테스트 파일을 같은 MR에 올리고, 자동 검사(CI)를 통과해야 합칩니다.' },
-  { title: '팀원에게 리뷰를 받고 고침', body: '같이 관리자 화면을 만든 팀원이 스레드로 단 지적을 하나씩 고쳐 해결했습니다.' },
-  { title: '팀원 코드도 같은 기준으로', body: '문제 되는 줄을 발췌해 달고, 실행해서 확인한 것과 코드만 읽고 판단한 것을 나눠 적었습니다.' },
+  { title: '올리기 전에 체크리스트로 검사', body: '실패했을 때의 처리와 범위 밖 값까지 체크리스트대로 보고, 고친 뒤에 올림' },
+  { title: '테스트도 함께 올려 CI로', body: '기능과 테스트 파일을 같은 MR에 올리고, 자동 검사(CI)를 통과해야 합침' },
+  { title: '팀원에게 리뷰를 받고 고침', body: '같이 관리자 화면을 만든 팀원이 스레드로 단 지적을 하나씩 고쳐 해결함' },
+  { title: '팀원 코드도 같은 기준으로', body: '문제 되는 줄을 발췌해 달고, 실행해서 확인한 것과 코드만 읽고 판단한 것을 나눠 적음' },
 ];
 
 /**

@@ -73,7 +73,7 @@ export default function GlocareBlock() {
               );
             })}
           </ul>
-          <span className="gcard__basis">막대 길이는 걸린 시간입니다. 짧을수록 빠릅니다. 측정 조건은 케이스 스터디에 있습니다.</span>
+          <span className="gcard__basis">막대 길이는 걸린 시간(짧을수록 빠름) · 측정 조건은 케이스 스터디에 있음</span>
         </div>
       </div>
 

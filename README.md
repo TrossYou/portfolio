@@ -26,9 +26,8 @@ case-studies/   케이스 스터디 다섯 편과 검증 전 원본
 assets/         이미지. 케이스 스터디와 사이트가 같은 파일을 씀
 site/           포트폴리오 사이트 (React 19 · Vite)
 deck/           제출용 PDF 장표 원본 (1920×1080, 헤드리스 Chrome으로 인쇄)
-design-system/  토큰과 React 컴포넌트
+design-system/  디자인 기준(README.md 하나) · 토큰 · React 컴포넌트
 data/           기간 · 인원 · 별점 같은 사실의 원본
-docs/design.md  표기 규격
 ```
 
 원본과 복사본의 관계, 고치는 순서는 [MAINTENANCE.md](MAINTENANCE.md)에 있음

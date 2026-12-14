@@ -3,7 +3,7 @@ import type { Project } from '@data/projects';
 
 type Props = { project: Project; withCaseStudy?: boolean; withNotes?: boolean };
 
-/** Live · Demo · Video · Case Study · Repo. 있는 것만, 이 순서로. withNotes 면 링크 옆에 짧은 설명을 붙인다 */
+/** Live, Demo, Video, Case Study, Repo. 있는 것만, 이 순서로. withNotes 면 링크 옆에 짧은 설명을 붙인다 */
 export default function ProjectBadges({ project, withCaseStudy = true, withNotes = false }: Props) {
   const { links, linkNotes, caseStudy, slug } = project;
   const note = (k: 'live' | 'demo' | 'video') =>

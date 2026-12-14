@@ -4,7 +4,7 @@
 
 ### formabridge
 
-2025.03–11 · 4인 · K-PaaS 공모전 · 풀스택 · 배치 자동화
+2025.03–11, 4인, K-PaaS 공모전, 풀스택, 배치 자동화
 
 <a href="https://github.com/formalBridge/project_alpha"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Repo-4C6CB3?style=for-the-badge&logo=github&logoColor=white"><img src="https://img.shields.io/badge/Repo-2E4A8B?style=for-the-badge&logo=github&logoColor=white" alt="Repo"></picture></a>
 
@@ -174,7 +174,7 @@
 
 ## 기술 스택
 
-Remix (React + Vite) · TypeScript · Prisma · PostgreSQL · Docker · Kubernetes · GitHub Actions (GHCR) · pnpm
+Remix (React + Vite), TypeScript, Prisma, PostgreSQL, Docker, Kubernetes, GitHub Actions (GHCR), pnpm
 
 ---
 

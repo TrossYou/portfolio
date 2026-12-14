@@ -22,7 +22,7 @@ export default function NotePage({ slug }: { slug: string }) {
           <span className="ty-eyebrow">기록</span>
           <h1 className="display">{note.tagline}</h1>
           <span className="detail-head__name">{note.name}</span>
-          <span className="ty-meta">{[note.period, note.context].join(' · ')}</span>
+          <span className="ty-meta">{[note.period, note.context].join(', ')}</span>
         </div>
       </section>
 

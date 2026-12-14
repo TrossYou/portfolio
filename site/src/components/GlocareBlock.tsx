@@ -6,7 +6,7 @@ import { glocareBars, glocareScale } from '@data/site';
 const num = (v?: string) => Number((v ?? '').replace(/[^0-9.]/g, ''));
 const defined = (m: Metric | undefined): m is Metric => m !== undefined;
 
-/** 글로케어: 소개 · 속도 막대 · 작업 규모 */
+/** 글로케어: 소개, 속도 막대, 작업 규모 */
 export default function GlocareBlock() {
   const p = projects.find((x) => x.slug === 'glocare');
   const bars = glocareBars
@@ -19,7 +19,7 @@ export default function GlocareBlock() {
     <div id="glocare" className="glocare">
       <div className="glocare__head">
         <div className="glocare__title">
-          <span className="ty-eyebrow">해온 일 · {p.period}</span>
+          <span className="ty-eyebrow">해온 일, {p.period}</span>
           <h2 className="glocare__h2">글로케어 — 외국인 요양보호사 교육 회사의 직원용 관리자 화면</h2>
         </div>
         {p.aiMode ? <span className="ty-badge ty-badge--quiet">{p.aiMode}</span> : null}
@@ -73,7 +73,7 @@ export default function GlocareBlock() {
               );
             })}
           </ul>
-          <span className="gcard__basis">막대 길이는 걸린 시간(짧을수록 빠름) · 측정 조건은 케이스 스터디에 있음</span>
+          <span className="gcard__basis">막대 길이는 걸린 시간(짧을수록 빠름), 측정 조건은 케이스 스터디에 있음</span>
         </div>
       </div>
 
@@ -82,7 +82,7 @@ export default function GlocareBlock() {
           글로케어에서 정한 것과 틀린 것 →
         </Link>
         <span className="glocare__scale">
-          머지된 MR {scale[0]?.value}건 · 완료한 작업 티켓 {scale[1]?.value}건 · 기준 SSAFY GitLab · Jira, 2026.11.20 조회
+          머지된 MR {scale[0]?.value}건, 완료한 작업 티켓 {scale[1]?.value}건, 기준 SSAFY GitLab, Jira, 2026.11.20 조회
         </span>
       </div>
     </div>

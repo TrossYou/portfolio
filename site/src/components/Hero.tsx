@@ -3,7 +3,7 @@ import { withBase } from '../lib/links';
 
 const href = (h: string) => (h.startsWith('/') ? withBase(h) : h);
 
-/** 첫 화면. 왼쪽 큰 글씨 · 보조 문장 · 버튼, 오른쪽 「받았던 부탁」 창 */
+/** 첫 화면. 왼쪽 큰 글씨, 보조 문장, 버튼, 오른쪽 「받았던 부탁」 창 */
 export default function Hero() {
   return (
     <section className="hero">

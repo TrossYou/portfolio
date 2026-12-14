@@ -1,5 +1,5 @@
 /**
- * 사람 · 이력 · 홈 문구 · AI를 쓰기 전 프로젝트 · 연락처. 전부 사실이며 출처가 있다.
+ * 사람, 이력, 홈 문구, AI를 쓰기 전 프로젝트, 연락처. 전부 사실이며 출처가 있다.
  * 읽기용 사본은 facts.md. 스킬은 skills.json, 타임라인은 timeline.json.
  * 숫자는 여기 다시 적지 않고 projects.ts 의 Metric key 로 가리킨다.
  */
@@ -18,13 +18,13 @@ export const person = {
   title: ['기준을 먼저 정하고,', '바뀐 것은 숫자로 확인하는', '프론트엔드 개발자'] as const,
   /** 큰 글씨 아래 한 문장. 장표 자기소개와 같은 뜻 */
   lead: '화면이 느리거나 업무가 번거로운 곳을 찾으면 바꾸기 전과 뒤를 재고, 같은 조건에서 다시 재서 확인된 것만 개선으로 남기고, 무엇을 만들지와 어떤 기준으로 동작할지를 먼저 정함',
-  /** 검색 · 공유 미리보기 한 줄 */
+  /** 검색, 공유 미리보기 한 줄 */
   summary: '기준을 먼저 정하고, 바뀐 것은 숫자로 확인하는 프론트엔드 개발자',
   /** 이력 섹션의 사실 격자 */
   about: [
-    { label: '교육', value: 'SSAFY 15기 · 2026.01–12' },
+    { label: '교육', value: 'SSAFY 15기, 2026.01–12' },
     { label: '학력', value: '숭실대학교 컴퓨터학부 졸업' },
-    { label: '자격', value: '정보처리기사 · SQLD · TOPCIT 수준 3 · TOEIC Speaking IH' },
+    { label: '자격', value: '정보처리기사, SQLD, TOPCIT 수준 3, TOEIC Speaking IH' },
   ],
 };
 
@@ -49,7 +49,7 @@ export const timeline: TimelineItem[] = timelineJson as TimelineItem[];
 export const historyKinds: TimelineKind[] = ['교육', '자격', '수상', '활동'];
 
 /**
- * 홈 문구. 첫 화면의 「해결한 문제」 · 일하는 방식 네 단계 · AI가 쓴 코드를 거르는 네 가지.
+ * 홈 문구. 첫 화면의 「해결한 문제」, 일하는 방식 네 단계, AI가 쓴 코드를 거르는 네 가지.
  * 「해결한 문제」는 직접 찾은 일과 명세에 있던 일이 섞여 있다. 누가 시켰는지가 아니라 내가 했다는 것을 보인다(2026.11.20 사용자 설명).
  * 숫자는 projects.ts 의 Metric 과 같은 값이다.
  * 단계 근거: case-studies/harness.md 「바뀌어 온 순서」
@@ -67,19 +67,19 @@ export type Stage = { when: string; title: string; body: string; kind: 'solo' | 
 export const stages: Stage[] = [
   { when: '~ 2025', title: '직접 코딩', body: '음악 SNS, 중고 악기 거래, 운영체제 스케줄러까지 손으로 짬', kind: 'solo' },
   {
-    when: '2026.07 · PinLog',
+    when: '2026.07 PinLog',
     title: 'AI와 한 작업씩',
     body: '규칙 문서를 두고 하나씩 지시하다가, 커밋 전에 보고받고 승인하는 절차를 거쳐 여럿을 동시에 돌림',
     kind: 'one',
   },
   {
-    when: '2026.08 · FINCH',
+    when: '2026.08 FINCH',
     title: '역할을 나눔',
     body: '작업을 지시하고 검토하는 대화와, 모르는 개념을 공부하는 대화를 따로 둠',
     kind: 'roles',
   },
   {
-    when: '2026.10 · 글로케어',
+    when: '2026.10 글로케어',
     title: 'AI 팀을 운영',
     body: '배분, 감시, 리뷰 세션과 기능 세션 최대 5개를 돌리고 합치기, 지우기, 배포는 직접 허가함',
     kind: 'team',
@@ -88,7 +88,7 @@ export const stages: Stage[] = [
 
 /**
  * AI가 쓴 코드를 거르는 네 가지(2026.11.20 사용자 설명으로 고침).
- * 근거: case-studies/harness.md 「팀 리뷰」 · 「리뷰는 코드 발췌로」, glocare.md CI 장
+ * 근거: case-studies/harness.md 「팀 리뷰」, 「리뷰는 코드 발췌로」, glocare.md CI 장
  */
 export const checks = [
   { title: '올리기 전에 체크리스트로 검사', body: '실패했을 때의 처리와 범위 밖 값까지 체크리스트대로 보고, 고친 뒤에 올림' },
@@ -99,8 +99,8 @@ export const checks = [
 
 /**
  * 기능보다 먼저 정한 기준. 비교한 안 → 고른 안 → 몫.
- * 문장은 장표 deck/ssafy.html 8 · 12쪽 판단 카드와 같은 뜻이고, 근거는 각 케이스 스터디의 장(chapter 제목 그대로 — 앵커가 된다).
- * share 줄은 AI 에이전트 · 팀원 몫이라 빼지 않는다.
+ * 문장은 장표 deck/ssafy.html 8, 12쪽 판단 카드와 같은 뜻이고, 근거는 각 케이스 스터디의 장(chapter 제목 그대로 — 앵커가 된다).
+ * share 줄은 팀원이나 다른 파트의 몫, 해 보지 못한 것을 적는 자리다. 없으면 비운다.
  */
 export type Decision = {
   project: string;
@@ -111,7 +111,7 @@ export type Decision = {
   rejected: string;
   chosen: string;
   result?: string;
-  share: string;
+  share?: string;
 };
 
 export const decisions: Decision[] = [
@@ -123,7 +123,6 @@ export const decisions: Decision[] = [
     rejected: '옛 단계의 이름만 바꿔 유지 — 비자 진행이 큰 단계에서 보이지 않음',
     chosen: '결제, 교육원 배정, 날짜, 문자 기록에서 큰 단계 9개를 계산 — 직원이 켜는 표시 대신 실제 기록이 단계가 됨',
     result: '직원이 켜고 끄던 칸이 없어짐',
-    share: '판정 후보와 코드, 테스트는 AI 에이전트, 기준 선택은 직접',
   },
   {
     project: '글로케어',
@@ -132,7 +131,6 @@ export const decisions: Decision[] = [
     question: '다른 언어 저장이 실패하면 글을 올릴까',
     rejected: '모든 언어가 저장돼야 공개(팀원 리뷰 제안)',
     chosen: '한국어 원문이 저장되면 공개, 실패한 언어는 배지, 저장 안내, 이력으로 알림 — 지원 언어가 늘어나도 언어 하나의 실패가 글 전체를 막지 않게 함',
-    share: '저장 순서 코드와 README는 AI 에이전트, 정책과 근거는 직접',
   },
   {
     project: '글로케어',
@@ -140,9 +138,9 @@ export const decisions: Decision[] = [
     chapter: '권한은 역할별로 제안하고 DB 반영 전 머지는 멈춤',
     question: '권한을 직원마다 줄까, 역할마다 줄까',
     rejected: '직원마다 메뉴 권한 지정(DB 문서의 방식)',
-    chosen: '역할별 권한, 운영 설정은 관리자만 — 직원 두세 명이 거의 같은 일을 하는 실제 운영에 맞춤',
+    chosen: '역할별 권한, 운영 설정은 관리자만 — 새 직원이 오거나 권한이 바뀔 때 계정마다 다시 설정하지 않게 함',
     result: 'DB 담당에게 제안 → 다음 DB 문서에 역할별 권한 반영',
-    share: '기술 근거와 제안 글은 AI 에이전트, DB 문서와 최종 결정은 DB 담당',
+    share: 'DB 문서와 최종 결정은 DB 담당',
   },
   {
     project: 'FINCH',
@@ -151,23 +149,23 @@ export const decisions: Decision[] = [
     question: '401이 오면 바로 로그아웃시킬까',
     rejected: 'AI 요청을 공통 처리에서 빼기(에이전트 첫 안) — 예외 경로 목록을 잊으면 방어가 조용히 뚫림',
     chosen: '인터셉터는 하나로, 사용자 인증 오류 코드 셋일 때만 세션 처리 — 모르는 401은 세션을 건드리지 않음',
-    share: '문제를 처음 짚은 것은 백엔드 · 기준은 구현 전에 정함 · 구현은 다른 프론트엔드 팀원',
+    share: '문제를 처음 짚은 것은 백엔드, 기준은 구현 전에 정함, 구현은 다른 프론트엔드 팀원',
   },
   {
     project: 'FINCH',
     slug: 'finch',
-    chapter: '시세 받는 방식을 화면 밖으로 숨긴 안을 승인했지만, 바꿔 보지는 못함',
+    chapter: '시세 받는 방식을 화면 밖으로 숨겼지만, 바꿔 보지는 못함',
     question: '시세를 받는 방식이 바뀌면 화면도 고쳐야 할까',
     rejected: '보고받은 자리에서 바로 고치기',
     chosen: '이행 티켓을 따로 열고, 화면은 구독과 해지만 아는 공용 훅으로 모음',
-    share: '대조 요청과 티켓 결정은 직접, 구조 설계와 구현은 AI 에이전트 안을 승인 · 웹소켓으로 실제 교체는 해 보지 못함',
+    share: '웹소켓으로 실제 교체는 해 보지 못함',
   },
 ];
 
 /** 글로케어 블록의 속도 비교. key 는 projects.ts 의 Metric, note 는 막대 아래 짧은 기준 */
 export const glocareBars = [
-  { key: 'glocare-dashboard', note: '배포 사이트 · 10회 중앙값' },
-  { key: 'glocare-list', note: '같은 PC · 5회 중앙값 · 개선 여러 건을 합친 효과' },
+  { key: 'glocare-dashboard', note: '배포 사이트, 10회 중앙값' },
+  { key: 'glocare-list', note: '같은 PC, 5회 중앙값, 개선 여러 건을 합친 효과' },
 ];
 /** 글로케어 블록 아래 작업 규모 한 줄. projects.ts 의 Metric key */
 export const glocareScale = ['glocare-mr', 'glocare-jira'];

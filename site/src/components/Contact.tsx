@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { person } from '@data/site';
 
-/** 메일 버튼 · 복사 · GitHub. 폼은 없다 */
+/** 메일 버튼, 복사, GitHub. 폼은 없다 */
 export default function Contact() {
   const [done, setDone] = useState(false);
   useEffect(() => {

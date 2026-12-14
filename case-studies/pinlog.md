@@ -6,7 +6,7 @@
 
 ### PinLog
 
-2026.07–08 · 5주 · 6인 · SSAFY 팀 프로젝트 · 프론트엔드 기능 구현
+2026.07–08, 5주, 6인, SSAFY 팀 프로젝트, 프론트엔드 기능 구현
 
 <a href="https://youtu.be/lD5MbHL9TZ8"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Demo-4C6CB3?style=for-the-badge&logo=youtube&logoColor=white"><img src="https://img.shields.io/badge/Demo-2E4A8B?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo"></picture></a> <a href="https://github.com/Team-PinLog/front"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Repo-4C6CB3?style=for-the-badge&logo=github&logoColor=white"><img src="https://img.shields.io/badge/Repo-2E4A8B?style=for-the-badge&logo=github&logoColor=white" alt="Repo"></picture></a>
 
@@ -126,18 +126,7 @@
 
 ## 만드는 속도를 이해하는 속도가 따라가지 못함 <!-- kind: 틀림 -->
 
-- 프론트엔드 저장소 커밋의 대부분이 내 이름
-  - 하지만 코드의 상당 부분은 내가 직접 타이핑한 것이 아니라 에이전트가 만든 것
-- 프로젝트 초반에는 에이전트가 구현뿐 아니라 구조까지 잡아 줌
-- 코드가 나오는 속도를 내가 이해하는 속도가 따라가지 못함
-- 내가 판단한 범위와 에이전트가 제안하거나 구현한 범위는 아래와 같음
-
-| 내가 판단한 것 | 에이전트가 만든 것 |
-|---|---|
-| 동시 재발급, 재귀, 무한 재시도 위험을 테스트로 확인해 승인함 | single-flight 방식을 구상하고 구현함 |
-| 캐시 갱신이 빠진 곳을 화면별로 검토해 승인함 | 변경 작업별 무효화 대상을 정리함 |
-| 구현된 것과 제안된 것의 구분을 검토해 승인함 | 재발급 실패 지점을 진단하고 완료 범위와 제안 범위를 구분함 |
-| 탭 간 재발급 공유, 서버 일시 오류인 503과 인증 만료인 401의 분리, 응답이 정해진 형식인지 확인하는 스키마 검사를 검토하고 승인함 | 그 구조를 제안함 |
+- 프로젝트 초반에는 AI로 구현 속도가 빨라, 코드가 나오는 속도를 내가 이해하는 속도가 따라가지 못함
 
 - 후반에는 인증 흐름 코드를 직접 따라 읽으며 "이걸 지우면 뭐가 깨지나"에 답하는 방식으로 공부함
 - 그렇게 격차를 좁혔지만 완전히 메우지는 못함
@@ -164,18 +153,17 @@
 
 ## 에이전트와 일한 방식
 
-- 구현의 상당 부분을 에이전트에게 맡김
 - 규칙과 확인 관문을 먼저 적고 시작해, 실패할 때마다 고침
 - 여러 에이전트를 병렬로 돌리다 겪은 실패와 재설계는 따로 적었음
 
-[상세 보기 — 에이전트 하네스 · PinLog](harness.md#금지-옆에-허용되는-행위를-함께-적음)
+[상세 보기 — 에이전트 하네스, PinLog](harness.md#금지-옆에-허용되는-행위를-함께-적음)
 
 ---
 
 ## 기술 스택
 
-- React 19 · TypeScript · Vite · TanStack Router/Query · Tailwind CSS · Axios · Zod · React Hook Form · Vitest
-- Nginx 정적 이미지 · Kubernetes 배포 (Infra 저장소 GitOps 경계)
+- React 19 TypeScript, Vite, TanStack Router/Query, Tailwind CSS, Axios, Zod, React Hook Form, Vitest
+- Nginx 정적 이미지, Kubernetes 배포 (Infra 저장소 GitOps 경계)
 - 구조와 데이터 흐름은 [`docs/architecture.md`](https://github.com/Team-PinLog/front/blob/dev/docs/architecture.md)에 있음
 - 트러블슈팅 기록은 16건(2026.08.25 기준), [`docs/troubleshooting/`](https://github.com/Team-PinLog/front/blob/dev/docs/troubleshooting/README.md)에 있음
 

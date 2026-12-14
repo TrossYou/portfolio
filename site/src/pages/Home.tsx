@@ -67,7 +67,7 @@ export default function Home() {
           <SkillList />
         </Section>
 
-        <Section id="history" eyebrow="교육 · 학력 · 자격" title="배워 온 길">
+        <Section id="history" eyebrow="교육, 학력, 자격" title="배워 온 길">
           <MetaGrid items={person.about} />
           <Timeline columns={2} items={history} />
         </Section>

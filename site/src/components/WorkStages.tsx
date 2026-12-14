@@ -19,7 +19,7 @@ function Diagram({ kind }: { kind: Stage['kind'] }) {
         <>
           <span className="stage__arrow">→</span>
           <span className="stage__col">
-            <i className="stage__tag">지시 · 검토</i>
+            <i className="stage__tag">지시, 검토</i>
             <i className="stage__tag">실행</i>
             <i className="stage__tag stage__tag--study">공부</i>
           </span>

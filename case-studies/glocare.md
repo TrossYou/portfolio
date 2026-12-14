@@ -4,7 +4,7 @@
 
 ### 글로케어
 
-2026.10–11 · 6주 · 6인 · SSAFY 기업 연계 · 관리자 화면(기능 단위 풀스택) · 개발 서버
+2026.10–11, 6주, 6인, SSAFY 기업 연계, 관리자 화면(기능 단위 풀스택), 개발 서버
 
 <a href="https://glocare.co.kr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Live-4C6CB3?style=for-the-badge"><img src="https://img.shields.io/badge/Live-2E4A8B?style=for-the-badge" alt="Live"></picture></a> <a href="https://glocare-admin-demo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Demo-4C6CB3?style=for-the-badge"><img src="https://img.shields.io/badge/Demo-2E4A8B?style=for-the-badge" alt="Demo"></picture></a> <a href="https://youtu.be/2vQnbvxbQD4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Video-4C6CB3?style=for-the-badge&logo=youtube&logoColor=white"><img src="https://img.shields.io/badge/Video-2E4A8B?style=for-the-badge&logo=youtube&logoColor=white" alt="Video"></picture></a>
 
@@ -23,7 +23,7 @@
 - 내 몫: 관리자 화면 기능을 다른 팀원 한 명과 티켓 단위로 나눠 맡고 2026.10.24부터 팀의 개발 서버(EC2, Docker, nginx)와 GitLab CI(MR 검사, 자동 배포)를 담당함
   - 맡은 기능은 화면부터 서버 액션, Supabase 조회, 저장까지 기능 단위로 구현함
   - 팀 저장소에서 내가 처음 만든 관리자 화면 서버 쪽 파일(서버 액션, 조회) 198개(2026.11.26 확인)
-  - 코드 대부분은 AI 코딩 에이전트가 쓰고, 무엇을 만들지와 어떤 안을 고를지, main에 넣을지를 정하고 미리보기와 측정으로 확인함
+  - AI 코딩 에이전트로 구현하고, 무엇을 만들지와 어떤 안을 고를지, main에 넣을지를 정하고 미리보기와 측정으로 확인함
 - 주소
   - 서비스: [glocare.co.kr](https://glocare.co.kr) — 운영 중인 교육생 웹(2026.12.01 확인)
   - 관리자 화면 데모: [glocare-admin-demo.vercel.app](https://glocare-admin-demo.vercel.app/) — 계정 `demo@demo.com` / `demo1234`
@@ -58,15 +58,15 @@
 
 ![교육생 상세 진행 탭](../assets/glocare/admin-student-after.jpg)
 
-<sub>교육생 상세의 진행 탭 · 진행 단계와 다음 할 일을 결제와 배정 기록에서 계산해 보임 · 더미 데이터</sub>
+<sub>교육생 상세의 진행 탭, 진행 단계와 다음 할 일을 결제와 배정 기록에서 계산해 보임, 더미 데이터</sub>
 
 ![대시보드 오늘 할 일](../assets/glocare/admin-dashboard.jpg)
 
-<sub>대시보드 첫 화면 · 오늘 할 일 건수와 주간 일정 · 더미 데이터</sub>
+<sub>대시보드 첫 화면, 오늘 할 일 건수와 주간 일정, 더미 데이터</sub>
 
 ![대시보드 통계 탭](../assets/glocare/admin-stats.jpg)
 
-<sub>대시보드 통계 탭 · 기간을 골라 운영 지표를 봄 · 더미 데이터</sub>
+<sub>대시보드 통계 탭, 기간을 골라 운영 지표를 봄, 더미 데이터</sub>
 
 ---
 
@@ -441,7 +441,7 @@
 
 ## 기술 스택
 
-Next.js (App Router) · React · TypeScript · Supabase (PostgreSQL) · Zod · Docker · nginx · GitLab CI
+Next.js (App Router), React, TypeScript, Supabase (PostgreSQL), Zod, Docker, nginx, GitLab CI
 
 ---
 

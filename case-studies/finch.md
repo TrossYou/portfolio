@@ -6,7 +6,7 @@
 
 ### FINCH
 
-2026.08–09 · 6주 · 5인 · SSAFY 팀 프로젝트 · 프론트엔드 구현 전반
+2026.08–09, 6주, 5인, SSAFY 팀 프로젝트, 프론트엔드 구현 전반
 
 <a href="https://finchapp.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Live-4C6CB3?style=for-the-badge"><img src="https://img.shields.io/badge/Live-2E4A8B?style=for-the-badge" alt="Live"></picture></a> <a href="https://youtu.be/4Cbu0-vMve4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Demo-4C6CB3?style=for-the-badge&logo=youtube&logoColor=white"><img src="https://img.shields.io/badge/Demo-2E4A8B?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo"></picture></a> <a href="https://github.com/Team-FINCH/finch-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Repo-4C6CB3?style=for-the-badge&logo=github&logoColor=white"><img src="https://img.shields.io/badge/Repo-2E4A8B?style=for-the-badge&logo=github&logoColor=white" alt="Repo"></picture></a>
 
@@ -33,7 +33,7 @@
 
 에이전트를 감독관, 워커, 튜터로 나눠 쓴 방식은 따로 적음
 
-**[상세 보기 — 에이전트 하네스 · FINCH](harness.md#작업을-감독하는-자리에서-학습하는-자리를-따로-뺌)**
+**[상세 보기 — 에이전트 하네스, FINCH](harness.md#작업을-감독하는-자리에서-학습하는-자리를-따로-뺌)**
 
 ### 화면
 
@@ -42,7 +42,7 @@
 - 정지 화면으로 충분한 나머지와 제품 소개는 팀 저장소에 있음
 
 [![전체 화면](https://img.shields.io/badge/전체_화면_8종-15181C?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-FINCH/finch-frontend#-화면)
-[![아키텍처](https://img.shields.io/badge/아키텍처·기술스택-343A42?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-FINCH/finch-frontend#️-tech-stack)
+[![아키텍처](https://img.shields.io/badge/아키텍처, 기술스택-343A42?style=flat-square&logo=github&logoColor=white)](https://github.com/Team-FINCH/finch-frontend#️-tech-stack)
 [![시연 영상](https://img.shields.io/badge/전체_흐름_영상-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/4Cbu0-vMve4)
 
 | **종목 상세** | **AI 채팅** | **매수** |
@@ -194,7 +194,7 @@
 
 ---
 
-## 시세 받는 방식을 화면 밖으로 숨긴 안을 승인했지만, 바꿔 보지는 못함 <!-- kind: 남김 -->
+## 시세 받는 방식을 화면 밖으로 숨겼지만, 바꿔 보지는 못함 <!-- kind: 남김 -->
 
 - 팀 계약은 화면이 시세를 구독하고 해제하는 동작만 알도록 요구했음
   - 나중에 값을 받는 방식이 바뀌어도 화면까지 고치지 않으려는 경계였음
@@ -219,8 +219,6 @@
 
 - 전송 방식을 실제로 바꿨을 때 화면이 그대로인지는 **확인되지 않았음**
   - 지금 있는 것은 바꿔도 화면이 안 바뀌게 해 둔 구조이며, 실제 교체를 견디는지는 증명되지 않았음
-- 경계를 어디에 두고 무엇을 돌려줄지도 에이전트가 낸 안이었음
-  - 내 몫은 계약 대조를 요청하고, 이행 티켓을 열기로 정하고, 그 안을 승인한 것까지였음
 
 ---
 
@@ -253,12 +251,6 @@
   - 폐기된 절차를 가리키던 문장은 끊음
   - 아직 정하지 않은 것은 누가 언제 정하는지 적음
 - 같은 날 다른 팀원이 리뷰하고 머지함
-
-**이 판단의 한계**
-
-- 폐기된 절차를 가리키는 문장이 회귀 고리였다는 진단은 에이전트가 도달한 것이었음
-- 내 몫은 맥락을 묻고, 별도 티켓으로 열고, 문서를 구현에 맞추는 방향을 승인한 것까지였음
-  - 문서를 대조하고 고치는 작업도 에이전트가 맡음
 
 ---
 

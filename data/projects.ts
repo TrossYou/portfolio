@@ -30,7 +30,7 @@ export type Project = {
   tagline: string;
   /** 카드에 쓰는 한 문장. 평범한 문장으로 */
   summary?: string;
-  /** 메타 줄 순서: 기간 · 기간 길이 · 인원 · 맥락 · 역할 */
+  /** 메타 줄 순서: 기간, 기간 길이, 인원, 맥락, 역할 */
   period: string;
   duration?: string;
   team: string;
@@ -41,7 +41,7 @@ export type Project = {
   featured?: boolean;
   /** 홈 카드의 단계 배지. 그 프로젝트에서 AI와 일을 나눈 방식(일하는 방식 섹션의 단계 이름과 같음) */
   aiMode?: string;
-  /** 홈 카드 아래 두 줄: 제가 한 일 · 결과 */
+  /** 홈 카드 아래 두 줄: 제가 한 일, 결과 */
   did?: string;
   result?: string;
   /** 홈 카드 화면. 없으면 screens[0] */
@@ -70,7 +70,7 @@ export type Project = {
 };
 
 export const metaLine = (p: Pick<Project, 'period' | 'duration' | 'team' | 'context' | 'role'>) =>
-  [p.period, p.duration, p.team, p.context, p.role].filter(Boolean).join(' · ');
+  [p.period, p.duration, p.team, p.context, p.role].filter(Boolean).join(', ');
 
 export const projects: Project[] = [
   {
@@ -83,21 +83,21 @@ export const projects: Project[] = [
     duration: '6주',
     team: '6인',
     context: 'SSAFY 기업 연계',
-    role: '관리자 화면(기능 단위 풀스택) · 개발 서버',
+    role: '관리자 화면(기능 단위 풀스택), 개발 서버',
     tags: [{ label: '운영 중', accent: true }, { label: 'SSAFY 기업 연계' }],
     featured: true,
     aiMode: 'AI 팀 운영',
-    // 근거: 디자인은 볼트 사건 102~110(Claude Design 시안 · 클릭형 프로토타입), 화면 63개는 아래 Metric(팀 전체),
-    // 내가 처음 만든 기능은 팀 레포 admin/src/features 의 첫 커밋 작성자(student · staff · messaging, 2026.11.20 확인),
-    // 관리자 화면 3명은 사용자 설명(2026.11.20), 개발 서버 · CI는 사건 91~97, 영상은 사용자 설명과 발표 구성 문서 C91
-    // 기능 단위 풀스택: 팀 레포 origin/main 69227d02에서 내가 처음 만든 admin 서버 쪽 파일(서버 액션 · 조회) 198개(2026.11.26 확인)
+    // 근거: 디자인은 볼트 사건 102~110(Claude Design 시안, 클릭형 프로토타입), 화면 63개는 아래 Metric(팀 전체),
+    // 내가 처음 만든 기능은 팀 레포 admin/src/features 의 첫 커밋 작성자(student, staff, messaging, 2026.11.20 확인),
+    // 관리자 화면 3명은 사용자 설명(2026.11.20), 개발 서버, CI는 사건 91~97, 영상은 사용자 설명과 발표 구성 문서 C91
+    // 기능 단위 풀스택: 팀 레포 origin/main 69227d02에서 내가 처음 만든 admin 서버 쪽 파일(서버 액션, 조회) 198개(2026.11.26 확인)
     roles: [
       { name: '디자인 시안', line: '교육생 웹 화면 시안과 클릭형 프로토타입' },
       { name: '관리자 화면', line: '3명이 함께 만든 화면 63개 중 교육생, 직원 권한, 문자 발송과 공용 부품. 맡은 기능은 화면부터 서버 액션까지' },
-      { name: '개발 서버 · CI', line: 'Docker와 nginx 개발 서버, MR 자동 검사와 배포' },
+      { name: '개발 서버, CI', line: 'Docker와 nginx 개발 서버, MR 자동 검사와 배포' },
       { name: '영상 포트폴리오', line: '서비스를 소개하는 60초 영상' },
     ],
-    keywords: ['업무 기록 자동 연결', 'AI 팀 운영', '개발 서버 · CI'],
+    keywords: ['업무 기록 자동 연결', 'AI 팀 운영', '개발 서버, CI'],
     screens: [
       {
         src: 'glocare/admin-student-after.jpg',
@@ -130,15 +130,15 @@ export const projects: Project[] = [
     },
     linkNotes: {
       live: '운영 중인 교육생 웹',
-      demo: '관리자 화면 데모 · 가짜 데이터 · demo@demo.com / demo1234',
-      video: '관리자 화면 시연 영상 · 약 1분',
+      demo: '관리자 화면 데모, 가짜 데이터, demo@demo.com / demo1234',
+      video: '관리자 화면 시연 영상, 약 1분',
     },
     caseStudy: 'glocare',
     meta: [
       { label: '기간', value: '2026.10.06–11.18' },
-      { label: '역할', value: '관리자 화면 기능 단위 풀스택 · 개발 서버 · CI' },
-      { label: '규모', value: '6인 · 관리자 화면 3' },
-      { label: '작업 규모', value: '머지된 MR 285건 · 완료한 작업 티켓 201건' },
+      { label: '역할', value: '관리자 화면 기능 단위 풀스택, 개발 서버, CI' },
+      { label: '규모', value: '6인, 관리자 화면 3' },
+      { label: '작업 규모', value: '머지된 MR 285건, 완료한 작업 티켓 201건' },
     ],
     metrics: [
       {
@@ -147,7 +147,7 @@ export const projects: Project[] = [
         from: '1,300',
         unit: 'ms',
         label: '대시보드 첫 화면 응답',
-        source: '배포 사이트, 같은 브라우저 · 계정, 전 3회 · 후 10회 중앙값, 2026.11',
+        source: '배포 사이트, 같은 브라우저, 계정, 전 3회, 후 10회 중앙값, 2026.11',
       },
       {
         key: 'glocare-list',
@@ -155,13 +155,13 @@ export const projects: Project[] = [
         from: '1.16',
         unit: '초',
         label: '교육생 목록이 그려지는 시간',
-        source: '같은 PC · 같은 개발 DB · 운영 빌드, Lighthouse 5회 중앙값. 11.13판과 11.20판 비교, 로딩 개선 여러 건을 합친 효과, 2026.11.20',
+        source: '같은 PC, 같은 개발 DB, 운영 빌드, Lighthouse 5회 중앙값. 11.13판과 11.20판 비교, 로딩 개선 여러 건을 합친 효과, 2026.11.20',
       },
       {
         value: '13',
         unit: '개',
         label: '문자 문구에서 교육생마다 DB 값으로 자동으로 채우는 자리({이름}, {교육원명}, {개강일} 등)',
-        source: '문자 템플릿의 자동 값 목록. 그 밖의 { } 자리는 보낼 때 직원이 입력. 「{」를 치면 값 목록이 뜨게 요구했고 구현은 AI 에이전트',
+        source: '문자 템플릿의 자동 값 목록. 그 밖의 { } 자리는 보낼 때 직원이 입력. 「{」를 치면 값 목록이 뜨게 함',
       },
       {
         value: '3',
@@ -174,7 +174,7 @@ export const projects: Project[] = [
         value: '34',
         unit: '건',
         label: 'MR 검사가 main 머지 전에 막은 실패. 그중 빌드 깨짐, 권한 확인 누락, 접근성 등 코드 문제 6건',
-        source: 'GitLab, 2026.10.24–11.22 머지된 MR 1,035개 중 31개. 팀 규칙 위반 11건 · 테스트 자체 문제 17건',
+        source: 'GitLab, 2026.10.24–11.22 머지된 MR 1,035개 중 31개. 팀 규칙 위반 11건, 테스트 자체 문제 17건',
       },
     ],
     scale: [
@@ -225,7 +225,7 @@ export const projects: Project[] = [
     aiMode: '역할을 나눔',
     did: '종목 상세, 주문, AI 채팅 화면과 백엔드와의 API 계약',
     result: '프론트엔드 커밋 692개 중 510개 (74%)',
-    keywords: ['실시간 시세 화면', 'API 계약 · 목 서버', '파트 간 소통'],
+    keywords: ['실시간 시세 화면', 'API 계약, 목 서버', '파트 간 소통'],
     screens: [
       { src: 'finch-banner.png', alt: 'FINCH 배너' },
       { src: 'finch-stock-detail.gif', alt: 'FINCH 종목 상세 화면', caption: '종목 상세' },
@@ -241,7 +241,7 @@ export const projects: Project[] = [
     meta: [
       { label: '기간', value: '2026.08.19–09.28' },
       { label: '역할', value: '프론트엔드 구현 전반' },
-      { label: '규모', value: '5인 · FE 2' },
+      { label: '규모', value: '5인, FE 2' },
       { label: '기여', value: 'FE 커밋 510 / 692' },
     ],
     metrics: [
@@ -315,13 +315,13 @@ export const projects: Project[] = [
     period: '2025.03–11',
     team: '4인',
     context: 'K-PaaS 공모전',
-    role: '풀스택 · 배치 자동화',
+    role: '풀스택, 배치 자동화',
     tags: [{ label: 'K-PaaS 공모전' }],
     links: { repo: 'https://github.com/formalBridge/project_alpha' },
     caseStudy: 'formabridge',
     meta: [
       { label: '기간', value: '2025.03–11' },
-      { label: '역할', value: '풀스택 · 배치 자동화' },
+      { label: '역할', value: '풀스택, 배치 자동화' },
       { label: '규모', value: '4인' },
       { label: '기여', value: '담당 커밋 53 / 184' },
     ],
@@ -338,12 +338,12 @@ export const projects: Project[] = [
     period: '2025.11',
     team: '3인',
     context: '숭실대 웹프로그래밍',
-    role: '회원 인증 · 게시글',
+    role: '회원 인증, 게시글',
     tags: [{ label: '수업' }],
     links: { repo: 'https://github.com/dongcheolpark/sorizip' },
     meta: [
       { label: '기간', value: '2025.11' },
-      { label: '역할', value: '회원 인증 · 게시글 관리' },
+      { label: '역할', value: '회원 인증, 게시글 관리' },
       { label: '규모', value: '3인' },
       { label: '기여', value: '담당 커밋 13 / 66' },
     ],
@@ -355,7 +355,7 @@ export const projects: Project[] = [
   },
 ];
 
-/** key 로 숫자 하나를 찾는다. 히어로 · 에이전트 운영 섹션이 프로젝트 숫자를 다시 적지 않고 가리킨다 */
+/** key 로 숫자 하나를 찾는다. 히어로, 에이전트 운영 섹션이 프로젝트 숫자를 다시 적지 않고 가리킨다 */
 export function findMetric(key: string): Metric | undefined {
   for (const p of projects) {
     const m = [...p.metrics, ...(p.scale ?? [])].find((x) => x.key === key);
@@ -380,10 +380,10 @@ export const notes: Note[] = [
     name: '에이전트 하네스',
     tagline: 'AI 코딩 에이전트에게 일을 맡기되, 판단은 사람이 하는 운영 방식',
     period: '2026.07–',
-    context: '개인 · PinLog에서 시작해 FINCH와 글로케어까지',
+    context: '개인, PinLog에서 시작해 FINCH와 글로케어까지',
     caseStudy: 'harness',
   },
 ];
 
-/** 상세 페이지 이전·다음 순서. 케이스 스터디가 있는 프로젝트만 */
+/** 상세 페이지 이전, 다음 순서. 케이스 스터디가 있는 프로젝트만 */
 export const caseStudyOrder = ['glocare', 'finch', 'pinlog', 'formabridge'];

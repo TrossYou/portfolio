@@ -17,7 +17,7 @@ export const person = {
    */
   title: ['기준을 먼저 정하고,', '바뀐 것은 숫자로 확인하는', '프론트엔드 개발자'] as const,
   /** 큰 글씨 아래 한 문장. 장표 자기소개와 같은 뜻 */
-  lead: '화면이 느리거나 업무가 번거로운 곳을 찾으면 바꾸기 전과 뒤를 재고, 같은 조건에서 다시 재서 확인된 것만 개선으로 남기고, 구현은 AI 에이전트에게 나눠 맡기되 무엇을 만들지와 어떤 기준으로 동작할지는 직접 정함',
+  lead: '화면이 느리거나 업무가 번거로운 곳을 찾으면 바꾸기 전과 뒤를 재고, 같은 조건에서 다시 재서 확인된 것만 개선으로 남기고, 무엇을 만들지와 어떤 기준으로 동작할지를 먼저 정함',
   /** 검색 · 공유 미리보기 한 줄 */
   summary: '기준을 먼저 정하고, 바뀐 것은 숫자로 확인하는 프론트엔드 개발자',
   /** 이력 섹션의 사실 격자 */
@@ -58,7 +58,7 @@ export type Found = { project: string; problem: string; from?: string; to: strin
 
 export const found: Found[] = [
   { project: '글로케어', problem: '직원이 교육생 진행 단계를 하나하나 켜고 있었음', to: '기록으로 자동 판정', href: '#glocare' },
-  { project: 'FINCH', problem: '백엔드 API가 나오기 전에는 화면을 만들 수 없었음', to: 'API 계약 · 목 서버', href: '/work/finch' },
+  { project: 'FINCH', problem: '백엔드 API가 나오기 전에는 화면을 만들 수 없었음', to: 'API 계약과 목 서버', href: '/work/finch' },
   { project: 'PinLog', problem: '검색 결과가 뜰 때 글씨체가 한 번 깜빡였음', from: '913', to: '149', unit: 'ms', href: '/work/pinlog' },
 ];
 
@@ -81,7 +81,7 @@ export const stages: Stage[] = [
   {
     when: '2026.10 · 글로케어',
     title: 'AI 팀을 운영',
-    body: '배분 · 감시 · 리뷰 세션과 기능 세션 최대 5개, 합치기 · 지우기 · 배포는 직접 허가해야 진행됨',
+    body: '배분, 감시, 리뷰 세션과 기능 세션 최대 5개를 돌리고 합치기, 지우기, 배포는 직접 허가함',
     kind: 'team',
   },
 ];
@@ -121,9 +121,9 @@ export const decisions: Decision[] = [
     chapter: '교육생의 진행 단계를 큰 단계 9개와 실제 기록으로 판정하게 정함',
     question: '진행 단계를 무엇으로 판정할까',
     rejected: '옛 단계의 이름만 바꿔 유지 — 비자 진행이 큰 단계에서 보이지 않음',
-    chosen: '결제 · 교육원 배정 · 날짜 · 문자 기록에서 큰 단계 9개를 계산 — 직원이 켜는 표시 대신 실제 기록이 단계가 됨',
+    chosen: '결제, 교육원 배정, 날짜, 문자 기록에서 큰 단계 9개를 계산 — 직원이 켜는 표시 대신 실제 기록이 단계가 됨',
     result: '직원이 켜고 끄던 칸이 없어짐',
-    share: '판정 후보 · 코드 · 테스트는 AI 에이전트, 기준 선택은 직접',
+    share: '판정 후보와 코드, 테스트는 AI 에이전트, 기준 선택은 직접',
   },
   {
     project: '글로케어',
@@ -131,8 +131,8 @@ export const decisions: Decision[] = [
     chapter: '다른 언어 저장이 실패해도 한국어 원문이 저장되면 글을 올리기로 정함',
     question: '다른 언어 저장이 실패하면 글을 올릴까',
     rejected: '모든 언어가 저장돼야 공개(팀원 리뷰 제안)',
-    chosen: '한국어 원문이 저장되면 공개, 실패한 언어는 배지 · 저장 안내 · 이력으로 알림 — 지원 언어가 늘어나도 언어 하나의 실패가 글 전체를 막지 않게 함',
-    share: '저장 순서 코드 · README는 AI 에이전트, 정책과 근거는 직접',
+    chosen: '한국어 원문이 저장되면 공개, 실패한 언어는 배지, 저장 안내, 이력으로 알림 — 지원 언어가 늘어나도 언어 하나의 실패가 글 전체를 막지 않게 함',
+    share: '저장 순서 코드와 README는 AI 에이전트, 정책과 근거는 직접',
   },
   {
     project: '글로케어',
@@ -142,7 +142,7 @@ export const decisions: Decision[] = [
     rejected: '직원마다 메뉴 권한 지정(DB 문서의 방식)',
     chosen: '역할별 권한, 운영 설정은 관리자만 — 직원 두세 명이 거의 같은 일을 하는 실제 운영에 맞춤',
     result: 'DB 담당에게 제안 → 다음 DB 문서에 역할별 권한 반영',
-    share: '기술 근거 · 제안 글은 AI 에이전트, DB 문서와 최종 결정은 DB 담당',
+    share: '기술 근거와 제안 글은 AI 에이전트, DB 문서와 최종 결정은 DB 담당',
   },
   {
     project: 'FINCH',
@@ -159,8 +159,8 @@ export const decisions: Decision[] = [
     chapter: '시세 받는 방식을 화면 밖으로 숨긴 안을 승인했지만, 바꿔 보지는 못함',
     question: '시세를 받는 방식이 바뀌면 화면도 고쳐야 할까',
     rejected: '보고받은 자리에서 바로 고치기',
-    chosen: '이행 티켓을 따로 열고, 화면은 구독 · 해지만 아는 공용 훅으로 모음',
-    share: '대조 요청 · 티켓 결정은 직접, 구조 설계 · 구현은 AI 에이전트 안을 승인 · 웹소켓으로 실제 교체는 해 보지 못함',
+    chosen: '이행 티켓을 따로 열고, 화면은 구독과 해지만 아는 공용 훅으로 모음',
+    share: '대조 요청과 티켓 결정은 직접, 구조 설계와 구현은 AI 에이전트 안을 승인 · 웹소켓으로 실제 교체는 해 보지 못함',
   },
 ];
 
@@ -185,19 +185,19 @@ export const handCoded: HandItem[] = [
   {
     name: 'Sorizip',
     period: '2025.11',
-    line: '중고 악기 거래 플랫폼. 수업 3인 팀에서 JSP · Servlet 회원 인증과 게시글',
+    line: '중고 악기 거래 플랫폼. 수업 3인 팀에서 JSP, Servlet 회원 인증과 게시글',
     href: 'https://github.com/dongcheolpark/sorizip',
   },
   {
     name: 'algorithm',
     period: '2022–',
-    line: '프로그래머스 · 백준 · SWEA 풀이(Java)와 학습 로그 대시보드(Vanilla JS)',
+    line: '프로그래머스, 백준, SWEA 풀이(Java)와 학습 로그 대시보드(Vanilla JS)',
     href: 'https://trossyou.github.io/algorithm/',
   },
   {
     name: 'mood-music-recommender',
     period: '2025.06',
-    line: '이미지의 인물 · 배경 분위기를 CLIP으로 따로 읽어 음악을 추천. 컴퓨터비전 수업 개인 프로젝트',
+    line: '이미지의 인물과 배경 분위기를 CLIP으로 따로 읽어 음악을 추천. 컴퓨터비전 수업 개인 프로젝트',
     href: 'https://github.com/TrossYou/mood-music-recommender',
   },
   {

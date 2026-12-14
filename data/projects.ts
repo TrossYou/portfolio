@@ -93,15 +93,15 @@ export const projects: Project[] = [
     // 기능 단위 풀스택: 팀 레포 origin/main 69227d02에서 내가 처음 만든 admin 서버 쪽 파일(서버 액션 · 조회) 198개(2026.11.26 확인)
     roles: [
       { name: '디자인 시안', line: '교육생 웹 화면 시안과 클릭형 프로토타입' },
-      { name: '관리자 화면', line: '3명이 함께 만든 화면 63개 중 교육생 · 직원 권한 · 문자 발송과 공용 부품. 맡은 기능은 화면부터 서버 액션까지' },
-      { name: '개발 서버 · CI', line: 'Docker · nginx 개발 서버와 MR 자동 검사 · 배포' },
+      { name: '관리자 화면', line: '3명이 함께 만든 화면 63개 중 교육생, 직원 권한, 문자 발송과 공용 부품. 맡은 기능은 화면부터 서버 액션까지' },
+      { name: '개발 서버 · CI', line: 'Docker와 nginx 개발 서버, MR 자동 검사와 배포' },
       { name: '영상 포트폴리오', line: '서비스를 소개하는 60초 영상' },
     ],
     keywords: ['업무 기록 자동 연결', 'AI 팀 운영', '개발 서버 · CI'],
     screens: [
       {
         src: 'glocare/admin-student-after.jpg',
-        alt: '글로케어 관리자 화면의 교육생 상세. 진행 단계가 결제 · 배정 기록으로 판정되어 왼쪽에 표시됨',
+        alt: '글로케어 관리자 화면의 교육생 상세. 진행 단계가 결제와 배정 기록으로 판정되어 왼쪽에 표시됨',
         caption: '관리자 화면 교육생 상세',
         dummy: true,
       },
@@ -160,7 +160,7 @@ export const projects: Project[] = [
       {
         value: '13',
         unit: '개',
-        label: '문자 문구에서 교육생마다 DB 값으로 자동으로 채우는 자리({이름} · {교육원명} · {개강일} 등)',
+        label: '문자 문구에서 교육생마다 DB 값으로 자동으로 채우는 자리({이름}, {교육원명}, {개강일} 등)',
         source: '문자 템플릿의 자동 값 목록. 그 밖의 { } 자리는 보낼 때 직원이 입력. 「{」를 치면 값 목록이 뜨게 요구했고 구현은 AI 에이전트',
       },
       {
@@ -173,7 +173,7 @@ export const projects: Project[] = [
       {
         value: '34',
         unit: '건',
-        label: 'MR 검사가 main 머지 전에 막은 실패. 그중 빌드 깨짐 · 권한 확인 누락 · 접근성 등 코드 문제 6건',
+        label: 'MR 검사가 main 머지 전에 막은 실패. 그중 빌드 깨짐, 권한 확인 누락, 접근성 등 코드 문제 6건',
         source: 'GitLab, 2026.10.24–11.22 머지된 MR 1,035개 중 31개. 팀 규칙 위반 11건 · 테스트 자체 문제 17건',
       },
     ],
@@ -208,13 +208,13 @@ export const projects: Project[] = [
       },
     ],
     stack: ['Next.js', 'React', 'TypeScript', 'Supabase', 'Zod', 'Docker', 'nginx', 'GitLab CI'],
-    stackNote: 'Next.js · Supabase · Vercel은 기업이 요구한 스펙이고 개발 기간에는 SSAFY 서버를 개발 서버로 따로 구성해 씀',
+    stackNote: 'Next.js, Supabase, Vercel은 기업이 요구한 스펙이고 개발 기간에는 SSAFY 서버를 개발 서버로 따로 구성해 씀',
   },
   {
     slug: 'finch',
     name: 'FINCH',
     tagline: '내 계좌와 성향을 읽고 투자 판단을 돕는 AI 비서가 있는 증권 앱',
-    summary: '프론트엔드 구현 전반을 맡아 종목 상세 · 주문 · AI 채팅 화면과 API 계약 문서 · 목 서버를 만듦',
+    summary: '프론트엔드 구현 전반을 맡아 종목 상세, 주문, AI 채팅 화면과 API 계약 문서, 목 서버를 만듦',
     period: '2026.08–09',
     duration: '6주',
     team: '5인',
@@ -223,7 +223,7 @@ export const projects: Project[] = [
     tags: [{ label: 'SSAFY 팀 프로젝트' }],
     featured: true,
     aiMode: '역할을 나눔',
-    did: '종목 상세 · 주문 · AI 채팅 화면과 백엔드와의 API 계약',
+    did: '종목 상세, 주문, AI 채팅 화면과 백엔드와의 API 계약',
     result: '프론트엔드 커밋 692개 중 510개 (74%)',
     keywords: ['실시간 시세 화면', 'API 계약 · 목 서버', '파트 간 소통'],
     screens: [
@@ -261,7 +261,7 @@ export const projects: Project[] = [
     slug: 'pinlog',
     name: 'PinLog',
     tagline: '장소 이름이 기억나지 않아도 경험과 감정으로 다시 찾는 AI 장소 기록 서비스',
-    summary: '지도 기반 기록 · 자연어 검색 결과 · 컬렉션 피드 화면을 맡았고, 검색 결과가 뜰 때 서체가 바뀌던 깜빡임은 미리 받는 안을 제안하고 측정으로 확인함',
+    summary: '지도 기반 기록, 자연어 검색 결과, 컬렉션 피드 화면을 맡았고, 검색 결과가 뜰 때 서체가 바뀌던 깜빡임은 미리 받는 안을 제안하고 측정으로 확인함',
     period: '2026.07–08',
     duration: '5주',
     team: '6인',
@@ -380,7 +380,7 @@ export const notes: Note[] = [
     name: '에이전트 하네스',
     tagline: 'AI 코딩 에이전트에게 일을 맡기되, 판단은 사람이 하는 운영 방식',
     period: '2026.07–',
-    context: '개인 · PinLog에서 시작해 FINCH · 글로케어까지',
+    context: '개인 · PinLog에서 시작해 FINCH와 글로케어까지',
     caseStudy: 'harness',
   },
 ];

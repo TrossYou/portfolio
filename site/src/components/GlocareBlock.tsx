@@ -6,7 +6,7 @@ import { glocareBars, glocareScale } from '@data/site';
 const num = (v?: string) => Number((v ?? '').replace(/[^0-9.]/g, ''));
 const defined = (m: Metric | undefined): m is Metric => m !== undefined;
 
-/** 글로케어: 소개, 속도 막대, 작업 규모 */
+/** 글로케어: 소개, 운영 중 표시, 줄어든 비율을 앞에 둔 속도 막대, 작업 규모 */
 export default function GlocareBlock() {
   const p = projects.find((x) => x.slug === 'glocare');
   const bars = glocareBars
@@ -14,13 +14,17 @@ export default function GlocareBlock() {
     .filter((b): b is { m: Metric; note: string } => defined(b.m));
   const scale = glocareScale.map(findMetric).filter(defined);
   if (!p) return null;
+  const live = p.tags.find((t) => t.accent);
 
   return (
     <div id="glocare" className="glocare">
       <div className="glocare__head">
         <div className="glocare__title">
           <span className="ty-eyebrow">해온 일, {p.period}</span>
-          <h2 className="glocare__h2">글로케어 — 외국인 요양보호사 교육 회사의 직원용 관리자 화면</h2>
+          <div className="glocare__h2row">
+            <h2 className="glocare__h2">글로케어 — 외국인 요양보호사 교육 회사의 직원용 관리자 화면</h2>
+            {live ? <span className="ty-badge glocare__live">{live.label}</span> : null}
+          </div>
         </div>
         {p.aiMode ? <span className="ty-badge ty-badge--quiet">{p.aiMode}</span> : null}
       </div>
@@ -39,7 +43,7 @@ export default function GlocareBlock() {
       <div className="glocare__cards">
         <div className="ty-card gcard">
           <span className="gcard__kicker">속도</span>
-          <strong className="gcard__title">AI가 비교를 접자고 할 때 다시 재게 하고, 숫자로 확인된 것만 남김</strong>
+          <strong className="gcard__title">관리자 웹 로딩 개선, 대시보드를 탭으로 나누고 다시 재서 확인</strong>
           <ul className="bars">
             {bars.map(({ m, note }) => {
               const pct = Math.round((num(m.value) / num(m.from)) * 100);
@@ -47,8 +51,8 @@ export default function GlocareBlock() {
               return (
                 <li key={m.label} className="bar">
                   <span className="bar__what">
+                    <span className="bar__cut">−{100 - pct}%</span>
                     {label}
-                    <span className="bar__cut">{100 - pct}% 줄어듦</span>
                   </span>
                   <span className="bar__pair">
                     <span className="bar__tag">전</span>

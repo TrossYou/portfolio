@@ -268,7 +268,6 @@ export const projects: Project[] = [
     context: 'SSAFY 팀 프로젝트',
     role: '프론트엔드 기능 구현',
     tags: [{ label: 'SSAFY 팀 프로젝트' }],
-    featured: true,
     aiMode: 'AI와 한 작업씩',
     did: '검색 결과가 뜰 때 손글씨 서체가 바뀌어 보이는 깜빡임',
     result: '페이지 진입 후 서체 요청 시점 913ms → 149ms',
@@ -317,6 +316,10 @@ export const projects: Project[] = [
     context: 'K-PaaS 공모전',
     role: '풀스택, 배치 자동화',
     tags: [{ label: 'K-PaaS 공모전' }],
+    featured: true,
+    aiMode: '직접 코딩',
+    did: '음악 검색 API 연결, 메모와 검색 기능의 서버부터 화면까지, Spotify ID 백필 배치',
+    result: '커밋 184개 중 53개 (29%)',
     links: { repo: 'https://github.com/formalBridge/project_alpha' },
     caseStudy: 'formabridge',
     meta: [

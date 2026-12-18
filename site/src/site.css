@@ -787,6 +787,15 @@ html {
   gap: 20px;
   padding: var(--space-6);
 }
+.glocare__h2row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.glocare__live:hover {
+  background: var(--accent);
+}
 .gcard__kicker {
   font: 500 15px/22px var(--font-sans);
   color: var(--muted);
@@ -862,11 +871,9 @@ html {
   font: 700 16px/24px var(--font-sans);
 }
 .bar__cut {
-  font: 700 13px/18px var(--font-sans);
+  font: 700 32px/40px var(--font-num);
   color: var(--accent-text);
-  background: var(--tint);
-  border-radius: var(--radius-pill);
-  padding: 2px 8px;
+  letter-spacing: -0.01em;
 }
 .bar__pair {
   display: grid;
@@ -948,6 +955,14 @@ html {
   object-position: top;
   background: var(--band);
   border-bottom: var(--border-hair) solid var(--line);
+}
+.tile__plate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 600 32px/40px var(--font-num);
+  color: var(--ink-soft);
+  letter-spacing: -0.01em;
 }
 .tile__body {
   display: flex;

@@ -22,7 +22,7 @@ export const person = {
   summary: '처음 온 사람도 원하는 것을 바로 찾는 화면을 만드는 프론트엔드 개발자',
   /** 이력 섹션의 사실 격자 */
   about: [
-    { label: '교육', value: 'SSAFY 15기, 2026.01–12' },
+    { label: '교육', value: '삼성청년SW·AI아카데미(SSAFY) 15기, 2026.01–12' },
     { label: '학력', value: '숭실대학교 컴퓨터학부 졸업' },
     { label: '자격', value: '정보처리기사, SQLD, TOPCIT 수준 3, TOEIC Speaking IH' },
   ],
@@ -99,7 +99,7 @@ export const checks = [
 
 /**
  * 기능보다 먼저 정한 기준. 비교한 안 → 고른 안 → 몫.
- * 문장은 장표 deck/ssafy.html 8, 12쪽 판단 카드와 같은 뜻이고, 근거는 각 케이스 스터디의 장(chapter 제목 그대로 — 앵커가 된다).
+ * 문장은 장표 deck/ssafy.html 7, 11, 13쪽 판단 카드와 같은 뜻이고, 근거는 각 케이스 스터디의 장(chapter 제목 그대로 — 앵커가 된다).
  * share 줄은 팀원이나 다른 파트의 몫, 해 보지 못한 것을 적는 자리다. 없으면 비운다.
  */
 export type Decision = {
@@ -152,13 +152,14 @@ export const decisions: Decision[] = [
     share: '문제를 처음 짚은 것은 백엔드, 기준은 구현 전에 정함, 구현은 다른 프론트엔드 팀원',
   },
   {
-    project: 'FINCH',
-    slug: 'finch',
-    chapter: '시세 받는 방식을 화면 밖으로 숨겼지만, 바꿔 보지는 못함',
-    question: '시세를 받는 방식이 바뀌면 화면도 고쳐야 할까',
-    rejected: '보고받은 자리에서 바로 고치기',
-    chosen: '이행 티켓을 따로 열고, 화면은 구독과 해지만 아는 공용 훅으로 모음',
-    share: '웹소켓으로 실제 교체는 해 보지 못함',
+    project: 'formabridge',
+    slug: 'formabridge',
+    chapter: '외부 API를 인터페이스 뒤에 둠',
+    question: '계속 쓸지 모르는 외부 API를 화면에 어떻게 붙일까',
+    rejected: '화면이 MusicBrainz 응답을 그대로 받아 쓰기 — API를 바꾸면 화면도 따라 바뀜',
+    chosen: '화면에서 쓸 곡 정보의 형태를 인터페이스로 먼저 정하고, 외부 응답을 그 형태로 바꾸는 구현과 부르는 쪽을 나눔',
+    result: '넉 달 뒤 Spotify로 바꿀 때 부르는 쪽 파일은 3줄 추가, 3줄 삭제',
+    share: '교체는 다른 팀원, 같은 교체에서 검색 화면 코드는 크게 바뀜, 첫 인터페이스에 MusicBrainz 식별자가 남아 있었음',
   },
 ];
 
@@ -174,12 +175,6 @@ export const glocareScale = ['glocare-mr', 'glocare-jira'];
 export type HandItem = { name: string; period: string; line: string; href: string };
 
 export const handCoded: HandItem[] = [
-  {
-    name: 'formabridge',
-    period: '2025.03–11',
-    line: '음악 기록 SNS. K-PaaS 공모전, 4인. Remix 풀스택과 Spotify ID 백필 배치',
-    href: '/work/formabridge',
-  },
   {
     name: 'Sorizip',
     period: '2025.11',

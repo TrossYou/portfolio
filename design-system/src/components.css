@@ -140,9 +140,6 @@
 .ty-metagrid dt{font:700 13px/18px var(--font-sans);color:var(--muted)}
 .ty-metagrid dd{margin:0;font:500 16px/24px var(--font-sans);color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3)}
 .ty-metagrid dd a{color:var(--accent-text);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
-.ty-copy{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:var(--radius-pill);border:var(--border-hair) solid var(--line);background:transparent;color:var(--ink);font:500 12px/1 var(--font-sans);cursor:pointer}
-.ty-copy:hover{background:var(--tint)}
-.ty-copy[data-done="true"]{border-color:var(--accent);color:var(--accent-text)}
 
 .ty-chapternav{display:flex;flex-direction:column;gap:2px;margin:0;padding:0;list-style:none}
 .ty-chapternav a{display:flex;gap:var(--space-3);align-items:baseline;color:var(--ink-soft);text-decoration:none;font:400 15px/24px var(--font-sans);padding:4px 0 4px var(--space-3);border-left:2px solid var(--line)}

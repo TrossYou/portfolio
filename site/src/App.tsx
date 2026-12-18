@@ -1,7 +1,7 @@
 import { Suspense, lazy, useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import Header from './components/Header';
-import Footer from './components/Footer';
+import Contact from './components/Contact';
 import Home from './pages/Home';
 import { useInternalLinks } from './lib/links';
 
@@ -68,7 +68,8 @@ export default function App() {
           <Route path="*" element={<Home />} />
         </Routes>
       </Suspense>
-      <Footer />
+      {/* 연락 칸이 곧 사이트 푸터다. 모든 페이지 끝에 같은 것이 붙는다 */}
+      <Contact />
     </>
   );
 }

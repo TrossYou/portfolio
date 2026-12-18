@@ -17,7 +17,8 @@ export default function Header() {
       <nav className="site-nav" aria-label="주 메뉴">
         <a href={to('#work')}>해온 일</a>
         <a href={to('#how')}>일하는 방식</a>
-        <a href={to('#contact')}>연락하기</a>
+        {/* 연락 칸은 모든 페이지 끝에 있으니 지금 페이지 안에서 내려간다 */}
+        <a href="#contact">연락하기</a>
         <button type="button" className="ty-chip theme-toggle" onClick={toggle} aria-label="테마 전환">
           {theme === 'dark' ? '라이트' : '다크'}
         </button>

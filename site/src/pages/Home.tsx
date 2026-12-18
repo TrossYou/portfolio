@@ -9,7 +9,6 @@ import ProjectTile from '../components/ProjectTile';
 import SkillList from '../components/SkillList';
 import HandCoded from '../components/HandCoded';
 import Decisions from '../components/Decisions';
-import Contact from '../components/Contact';
 import { withBase } from '../lib/links';
 
 export default function Home() {
@@ -71,14 +70,6 @@ export default function Home() {
           <MetaGrid items={person.about} />
           <Timeline columns={2} items={history} />
         </Section>
-
-        <section id="contact" className="contact">
-          <div className="contact__text">
-            <h2 className="contact__title">함께 일할 자리가 있다면</h2>
-            <span className="contact__sub">메일이 가장 빠름</span>
-          </div>
-          <Contact />
-        </section>
       </div>
     </main>
   );

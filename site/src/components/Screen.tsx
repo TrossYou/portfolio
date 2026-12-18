@@ -10,7 +10,7 @@ export default function Screen({ screen, eager = false, className = '', showCapt
     <figure className={`screen ${className}`.trim()}>
       <span className="screen__frame">
         <img src={asset(screen.src)} alt={screen.alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
-        {screen.dummy ? <span className="screen__flag">더미 데이터</span> : null}
+        {screen.dummy ? <span className="screen__flag" title="더미 데이터로 찍은 화면">더미</span> : null}
       </span>
       {showCaption && screen.caption ? <figcaption className="screen__caption">{screen.caption}</figcaption> : null}
     </figure>

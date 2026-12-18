@@ -10,6 +10,8 @@ body {
   -webkit-font-smoothing: antialiased;
   word-break: keep-all;
   overflow-wrap: break-word;
+  /* 문단 끝 줄에 한 단어만 남지 않게. 제목은 따로 balance */
+  text-wrap: pretty;
 }
 * {
   box-sizing: border-box;
@@ -67,14 +69,6 @@ html {
   background: transparent;
   font-family: var(--font-sans);
 }
-.site-footer {
-  border-top: var(--border-hair) solid var(--line);
-  padding-block: var(--space-5) var(--space-7);
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--space-3);
-}
 .col {
   display: flex;
   flex-direction: column;
@@ -129,6 +123,7 @@ html {
 .screen__caption {
   font: 400 12px/18px var(--font-sans);
   color: var(--muted);
+  text-wrap: balance;
 }
 .screen-strip {
   display: grid;
@@ -138,6 +133,15 @@ html {
 }
 .screen-strip .screen__frame:has(img[src$='.gif']) {
   max-width: 254px;
+}
+/* 한 줄에 놓인 화면 캡처의 높이를 맞춤. 비율이 다른 캡처는 자르지 않고 칸 가운데에 둠 */
+.screen-strip .screen__frame:not(:has(img[src$='.gif'])) {
+  aspect-ratio: 16 / 9;
+  background: var(--surface);
+}
+.screen-strip .screen__frame:not(:has(img[src$='.gif'])) img {
+  height: 100%;
+  object-fit: contain;
 }
 
 /* 스킬: 이름 · 점 아래 할 수 있는 것 한 줄 */
@@ -1126,49 +1130,36 @@ html {
   color: var(--ink-soft);
 }
 
-/* 연락하기 */
+/* 연락하기: 모든 페이지 끝에 붙는 푸터. 글자 크기는 토큰 클래스(h3, lead)가 맡는다 */
+.site-contact {
+  padding-bottom: var(--space-8);
+}
 .contact {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
-  gap: var(--space-5);
-  padding: var(--space-7);
-  border-radius: 24px;
-  background: var(--tint);
-}
-.contact__text {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+  align-items: baseline;
+  gap: var(--space-3) var(--space-6);
+  padding-top: var(--space-6);
+  border-top: var(--border-hair) solid var(--line);
 }
 .contact__title {
   margin: 0;
-  font: 800 34px/46px var(--font-sans);
-  letter-spacing: -0.02em;
+  color: var(--ink);
 }
-.contact__sub {
-  font: 400 17px/26px var(--font-sans);
-  color: var(--ink-soft);
-}
-.contact__actions {
+.contact__links {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3) var(--space-4);
+  gap: var(--space-2) var(--space-5);
 }
-.contact__mail {
-  height: 56px;
-  font-size: 17px;
+.contact__link {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  white-space: nowrap;
 }
 @media (max-width: 640px) {
-  .contact {
-    padding: var(--space-6) var(--space-5);
-  }
-  .contact__title {
-    font-size: 26px;
-    line-height: 36px;
-  }
   .glocare__h2 {
     font-size: 28px;
     line-height: 38px;

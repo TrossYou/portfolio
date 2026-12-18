@@ -137,7 +137,7 @@ export const projects: Project[] = [
     meta: [
       { label: '기간', value: '2026.10.06–11.18' },
       { label: '역할', value: '관리자 화면 기능 단위 풀스택, 개발 서버, CI' },
-      { label: '규모', value: '6인, 관리자 화면 3' },
+      { label: '규모', value: '6인 중 관리자 화면 3명' },
       { label: '작업 규모', value: '머지된 MR 285건, 완료한 작업 티켓 201건' },
     ],
     metrics: [
@@ -241,7 +241,7 @@ export const projects: Project[] = [
     meta: [
       { label: '기간', value: '2026.08.19–09.28' },
       { label: '역할', value: '프론트엔드 구현 전반' },
-      { label: '규모', value: '5인, FE 2' },
+      { label: '규모', value: '5인 중 프론트엔드 2명' },
       { label: '기여', value: 'FE 커밋 510 / 692' },
     ],
     metrics: [

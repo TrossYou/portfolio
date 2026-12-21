@@ -58,7 +58,7 @@ export type Found = { project: string; problem: string; from?: string; to: strin
 
 export const found: Found[] = [
   { project: '글로케어', problem: '직원이 교육생 진행 단계를 하나하나 켜고 있었음', to: '기록으로 자동 판정', href: '#glocare' },
-  { project: 'FINCH', problem: '백엔드 API가 나오기 전에는 화면을 만들 수 없었음', to: 'API 계약과 목 서버', href: '/work/finch' },
+  { project: 'FINCH', problem: '화면을 옮기면 기다리던 AI 답이 사라졌음', to: '돌아오면 이어서 뜸', href: '/work/finch' },
   { project: 'PinLog', problem: '검색 결과가 뜰 때 글씨체가 한 번 깜빡였음', from: '913', to: '149', unit: 'ms', href: '/work/pinlog' },
 ];
 
@@ -81,7 +81,7 @@ export const stages: Stage[] = [
   {
     when: '2026.10 글로케어',
     title: 'AI 팀을 운영',
-    body: '배분, 감시, 리뷰 세션과 기능 세션 최대 5개를 돌리고 합치기, 지우기, 배포는 직접 허가함',
+    body: '티켓 분배, 알림, 리뷰 세션과 구현 세션 최대 5개를 돌리고 머지, 삭제, 배포는 직접 허가함',
     kind: 'team',
   },
 ];
@@ -145,11 +145,11 @@ export const decisions: Decision[] = [
   {
     project: 'FINCH',
     slug: 'finch',
-    chapter: '401만 보고 사용자를 로그아웃시키면 안 됐음',
-    question: '401이 오면 바로 로그아웃시킬까',
-    rejected: 'AI 요청을 공통 처리에서 빼기(에이전트 첫 안) — 예외 경로 목록을 잊으면 방어가 조용히 뚫림',
-    chosen: '인터셉터는 하나로, 사용자 인증 오류 코드 셋일 때만 세션 처리 — 모르는 401은 세션을 건드리지 않음',
-    share: '문제를 처음 짚은 것은 백엔드, 기준은 구현 전에 정함, 구현은 다른 프론트엔드 팀원',
+    chapter: '화면을 옮기면 사라지던 AI 답을 돌아왔을 때 이어 받게 함',
+    question: '진행 중인 AI 답을 어디에 둘까',
+    rejected: '전역 스토어(zustand)는 새로고침을 건너지 못하고, TanStack Query 캐시는 언제든 비워질 수 있음',
+    chosen: 'localStorage에 기다리는 작업을 두고 2초마다 확인 — 화면을 옮기거나 새로고침해도 돌아오면 답이 이어서 뜸',
+    share: '백엔드 계약이 확정되기 전에 설계, 기록에 있는 확인은 목 서버 재현까지',
   },
   {
     project: 'formabridge',

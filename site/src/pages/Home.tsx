@@ -58,7 +58,7 @@ export default function Home() {
           </ol>
         </Section>
 
-        <Section id="earlier" eyebrow="AI를 쓰기 전" title="직접 짠 코드">
+        <Section id="earlier" eyebrow="에이전트를 쓰기 전" title="직접 짠 코드">
           <HandCoded />
         </Section>
 

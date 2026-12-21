@@ -1,5 +1,5 @@
 /**
- * 사람, 이력, 홈 문구, AI를 쓰기 전 프로젝트, 연락처. 전부 사실이며 출처가 있다.
+ * 사람, 이력, 홈 문구, 에이전트를 쓰기 전 프로젝트, 연락처. 전부 사실이며 출처가 있다.
  * 읽기용 사본은 facts.md. 스킬은 skills.json, 타임라인은 timeline.json.
  * 숫자는 여기 다시 적지 않고 projects.ts 의 Metric key 로 가리킨다.
  */
@@ -171,7 +171,7 @@ export const glocareBars = [
 /** 글로케어 블록 아래 작업 규모 한 줄. projects.ts 의 Metric key */
 export const glocareScale = ['glocare-mr', 'glocare-jira'];
 
-/** AI를 쓰기 전 직접 짠 프로젝트. 한 줄씩 */
+/** 에이전트를 쓰기 전 직접 짠 프로젝트. 한 줄씩 */
 export type HandItem = { name: string; period: string; line: string; href: string };
 
 export const handCoded: HandItem[] = [

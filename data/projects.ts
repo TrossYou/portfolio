@@ -225,7 +225,7 @@ export const projects: Project[] = [
     aiMode: '역할을 나눔',
     did: '종목 상세, 주문, AI 채팅 화면과 백엔드와의 API 계약',
     result: '프론트엔드 커밋 692개 중 510개 (74%)',
-    keywords: ['실시간 시세 화면', 'API 계약, 목 서버', '파트 간 소통'],
+    keywords: ['시세 화면', 'API 계약, 목 서버', '파트 간 소통'],
     screens: [
       { src: 'finch-banner.png', alt: 'FINCH 배너' },
       { src: 'finch-stock-detail.gif', alt: 'FINCH 종목 상세 화면', caption: '종목 상세' },

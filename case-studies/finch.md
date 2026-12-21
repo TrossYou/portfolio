@@ -47,7 +47,7 @@
 
 | **종목 상세** | **AI 채팅** | **매수** |
 | :---: | :---: | :---: |
-| <img src="../assets/finch-stock-detail.gif" width="250" alt="종목 상세" /><br /><sub>실시간 시세 갱신과 기간별 캔들 차트</sub> | <img src="../assets/finch-ai-chat.gif" width="250" alt="AI 채팅" /><br /><sub>대기 표시 뒤 답이 한 글자씩 나오고 근거 출처가 따라옴</sub> | <img src="../assets/finch-order.gif" width="250" alt="매수" /><br /><sub>수량과 예상 금액, 주문 전후 비중 비교, 체결 뒤 보유 반영</sub> |
+| <img src="../assets/finch-stock-detail.gif" width="250" alt="종목 상세" /><br /><sub>시세 갱신과 기간별 캔들 차트</sub> | <img src="../assets/finch-ai-chat.gif" width="250" alt="AI 채팅" /><br /><sub>대기 표시 뒤 답이 한 글자씩 나오고 근거 출처가 따라옴</sub> | <img src="../assets/finch-order.gif" width="250" alt="매수" /><br /><sub>수량과 예상 금액, 주문 전후 비중 비교, 체결 뒤 보유 반영</sub> |
 
 ---
 

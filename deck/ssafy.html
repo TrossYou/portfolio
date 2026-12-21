@@ -368,7 +368,7 @@
     <tr><td class="n">Claude Code</td><td class="l"><span class="lvl a">능숙</span></td><td>글로케어 구현을 세션에 나눠 맡기고, MR 생성과 머지는 훅으로 멈춰 직접 허가</td></tr>
     <tr><td class="n">Next.js</td><td class="l"><span class="lvl b">활용</span></td><td>App Router로 관리자 웹 구현, 서버 액션으로 Supabase 조회와 저장</td></tr>
     <tr><td class="n">Remix, Prisma</td><td class="l"><span class="lvl b">활용</span></td><td>FormaBridge 화면부터 DB 모델까지 구현</td></tr>
-    <tr><td class="n">TanStack Query</td><td class="l"><span class="lvl b">활용</span></td><td>화면 단위로 실시간 시세 구독과 해제, 서버 상태 조회</td></tr>
+    <tr><td class="n">TanStack Query</td><td class="l"><span class="lvl b">활용</span></td><td>화면 단위로 시세 구독과 해제(폴링), 서버 상태 조회</td></tr>
     <tr><td class="n">MSW</td><td class="l"><span class="lvl b">활용</span></td><td>백엔드 회신 전에 목 서버로 화면 먼저 개발</td></tr>
     <tr><td class="n">Tailwind CSS</td><td class="l"><span class="lvl b">활용</span></td><td>v4로 세 프로젝트의 화면 작성</td></tr>
     <tr><td class="n">Java</td><td class="l"><span class="lvl b">활용</span></td><td>알고리즘 풀이 주 언어, JSP/Servlet 웹 구현(수업 프로젝트)</td></tr>
@@ -609,7 +609,7 @@
       <ul class="dash">
         <li>실무에서 더 쓰는 <b>nginx와 비교</b>하게 함</li>
       </ul>
-      <p class="out"><b>결과</b>nginx로 /admin 경로 분리<br>멘토가 /admin 주소로 확인</p>
+      <p class="out"><b>결과</b>nginx로 /admin 경로 분리<br>밖에서 /admin 로그인 화면 열림</p>
     </div>
   </div>
   <div class="pager">07 / 14</div>
@@ -719,7 +719,7 @@
     <div class="r">
       <div class="box"><h3>직접 구현한 주요 기능</h3>
         <ul class="dash">
-          <li><b>종목 상세</b> — 실시간 시세를 화면 단위로 구독과 해제, 기간별 캔들 차트</li>
+          <li><b>종목 상세</b> — 시세를 화면 단위로 구독과 해제(폴링), 기간별 캔들 차트</li>
           <li>AI 채팅, 매수, 매도, 거래 내역 화면</li>
           <li><b>API 계약 문서</b> 관리와 목 서버(MSW)<span class="ref">p.11</span></li>
         </ul></div>
